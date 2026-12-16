@@ -13,8 +13,8 @@ the agent made visible.
 | 2. Agent loop (free local model via Ollama) | Done |
 | 3. Web app (chat, tool-call timeline, EN/ES) | Done |
 | 4. MCP server | Done |
-| 5. Evals | Next |
-| 6. Polish and deploy | Planned |
+| 5. Evals (local model, graded by code, checked in CI) | Done |
+| 6. Polish and deploy | Next |
 
 Evals on the local model (qwen3:8b): <!-- eval-score -->37/39 checks (95%), 8/9 questions fully right<!-- /eval-score -->. See
 [evals/REPORT.md](evals/REPORT.md).
