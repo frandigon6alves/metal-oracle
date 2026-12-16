@@ -49,3 +49,12 @@ describe('setlist.fm client', () => {
     await expect(client.searchSetlists({ page: 2 })).rejects.toThrow('at least one filter');
   });
 });
+
+describe('setlistFmOrUnconfigured', () => {
+  it('without a key, fails each call saying how to get one instead of failing at startup', async () => {
+    const { setlistFmOrUnconfigured } = await import('../src/setlistfm.ts');
+    const client = setlistFmOrUnconfigured(undefined);
+    await expect(client.searchSetlists({ artistName: 'Sepultura' })).rejects.toThrow(/SETLISTFM_API_KEY/);
+    await expect(client.getSetlist('53be6b71')).rejects.toThrow(/setlist\.fm\/settings\/api/);
+  });
+});

@@ -85,6 +85,15 @@ MusicBrainz or setlist.fm is written twice.
 - The conversation lives in the browser (sessionStorage) and is sent back with each question; the
   server validates its shape and size. Nothing is stored on the server.
 
+## Milestone 4 notes
+
+- MCP TypeScript SDK v2 (`@modelcontextprotocol/server` 2.5, spec 2026-07-28), stdio through `serveStdio`.
+- Verified with the SDK's own client: in memory in the tests, and live over stdio against
+  MusicBrainz and setlist.fm. Claude Desktop is installed on the dev machine but has never been
+  opened, so the Desktop check is still to do; the config script and docs are ready.
+- A missing setlist.fm key no longer stops the server, web app or terminal script at startup: the
+  concert tools answer with how to get a key.
+
 ## Eval seeds
 
 Failures seen while building the agent with a small local model (qwen3:8b). Each becomes a golden

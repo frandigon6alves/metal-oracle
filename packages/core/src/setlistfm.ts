@@ -96,7 +96,7 @@ export function createSetlistFm({
   /** Test hooks: fake clock, sleep, retries. */
   http?: Partial<HttpClientOptions>;
 }) {
-  if (!apiKey) throw new Error('SETLISTFM_API_KEY is missing (get one at https://www.setlist.fm/settings/api)');
+  if (!apiKey) throw new Error(MISSING_KEY);
   const http = createHttpClient({
     source: 'setlist.fm',
     baseUrl: 'https://api.setlist.fm/rest/1.0/',
@@ -182,3 +182,14 @@ function toSetlist(s: z.infer<typeof RawSetlist>): Setlist {
 }
 
 export type SetlistFm = ReturnType<typeof createSetlistFm>;
+
+const MISSING_KEY = 'setlist.fm is not configured: set SETLISTFM_API_KEY (free key at https://www.setlist.fm/settings/api)';
+
+/** The setlist.fm client for a key that may be missing: without one, each call fails saying how to get it. */
+export function setlistFmOrUnconfigured(apiKey: string | undefined, opts: Omit<Parameters<typeof createSetlistFm>[0], 'apiKey'> = {}): SetlistFm {
+  if (apiKey) return createSetlistFm({ apiKey, ...opts });
+  const fail = async (): Promise<never> => {
+    throw new Error(MISSING_KEY);
+  };
+  return { searchSetlists: fail, getSetlist: fail };
+}

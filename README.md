@@ -12,8 +12,8 @@ the agent made visible.
 | 1. Core: MusicBrainz and setlist.fm clients, tools | Done |
 | 2. Agent loop (local model via Ollama, Claude) | Done |
 | 3. Web app (chat, tool-call timeline, EN/ES) | Done |
-| 4. MCP server | Next |
-| 5. Evals in CI | Planned |
+| 4. MCP server | Done |
+| 5. Evals in CI | Next |
 | 6. Polish and deploy | Planned |
 
 ## Develop
@@ -41,6 +41,9 @@ Or open the web app at http://localhost:3000 (English at `/en`, Spanish at `/es`
 pnpm dev
 pnpm e2e   # Playwright, desktop and phone, against a mocked answer stream
 ```
+
+Or use the tools from Claude Desktop or Claude Code through the MCP server: see
+[docs/MCP.md](docs/MCP.md).
 
 Band cards, concerts, the map and the setlist are built from the tool results, never from the
 model's text, so they can only show what MusicBrainz and setlist.fm returned.

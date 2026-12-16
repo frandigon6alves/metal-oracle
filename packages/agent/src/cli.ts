@@ -4,7 +4,7 @@
  *   pnpm --filter @metal-oracle/agent ask --provider anthropic "..."
  */
 import { parseArgs, styleText } from 'node:util';
-import { createMusicBrainz, createSetlistFm } from '@metal-oracle/core';
+import { createMusicBrainz, setlistFmOrUnconfigured } from '@metal-oracle/core';
 import { runAgent } from './agent.ts';
 import { createAnthropic } from './providers/anthropic.ts';
 import { createOllama } from './providers/ollama.ts';
@@ -34,7 +34,7 @@ const provider: Provider =
 
 const tools = {
   musicbrainz: createMusicBrainz({ contact: process.env.MUSICBRAINZ_CONTACT ?? 'https://github.com/frandigon6alves/metal-oracle' }),
-  setlistfm: createSetlistFm({ apiKey: process.env.SETLISTFM_API_KEY ?? '' }),
+  setlistfm: setlistFmOrUnconfigured(process.env.SETLISTFM_API_KEY),
 };
 
 const dim = (s: string) => styleText('dim', s);

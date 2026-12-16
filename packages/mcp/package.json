@@ -1,0 +1,25 @@
+{
+  "name": "@metal-oracle/mcp",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "bin": {
+    "metal-oracle-mcp": "./src/server.ts"
+  },
+  "scripts": {
+    "start": "node --env-file-if-exists=../../.env src/server.ts",
+    "test": "vitest run",
+    "typecheck": "tsc --noEmit",
+    "claude-desktop": "node scripts/claude-desktop.ts"
+  },
+  "dependencies": {
+    "@metal-oracle/core": "workspace:*",
+    "@modelcontextprotocol/server": "2.5.0"
+  },
+  "devDependencies": {
+    "@modelcontextprotocol/client": "2.5.0",
+    "@types/node": "^26.6.12",
+    "typescript": "^7.0.2",
+    "vitest": "^5.1.2"
+  }
+}
