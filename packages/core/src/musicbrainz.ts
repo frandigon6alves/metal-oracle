@@ -28,7 +28,10 @@ export interface Artist {
   name: string;
   type: string | null;
   country: string | null;
+  /** Where the artist is based (often just the country). */
   area: string | null;
+  /** Where the band was formed or the artist was born, often a city. */
+  formedIn: string | null;
   formed: string | null;
   disbanded: string | null;
   disambiguation: string | null;
@@ -88,8 +91,11 @@ export function createMusicBrainz({
   }
 
   async function getArtist(mbid: string): Promise<ArtistDetail> {
-    const raw = await http.getJson(`artist/${encodeURIComponent(mbid)}`, { inc: 'tags genres url-rels', fmt: 'json' }, RawArtist);
-    if (!raw) throw new Error(`artist ${mbid} not found`);
+    const raw = await http.getJson(`artist/${encodeURIComponent(mbid)}`, { inc: 'tags genres url-rels', fmt: 'json' }, RawArtist, {
+      notFoundAsNull: true,
+    });
+    // Models guess ids for famous bands; the error says how to get a real one.
+    if (!raw) throw new Error(`No artist has the id ${mbid}. Ids come from search_artists: search by name first, never guess an id.`);
     return {
       ...toArtist(raw),
       links: (raw.relations ?? []).flatMap((r) => (r.url ? [{ type: r.type, url: r.url.resource }] : [])),
@@ -123,7 +129,8 @@ function toArtist(a: z.infer<typeof RawArtist>): Artist {
     name: a.name,
     type: a.type ?? null,
     country: a.country ?? null,
-    area: a.area?.name ?? a['begin-area']?.name ?? null,
+    area: a.area?.name ?? null,
+    formedIn: a['begin-area']?.name ?? null,
     formed: a['life-span']?.begin ?? null,
     disbanded: a['life-span']?.ended ? (a['life-span']?.end ?? 'yes') : null,
     disambiguation: a.disambiguation || null,

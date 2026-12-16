@@ -53,6 +53,9 @@ for await (const ev of runAgent({ provider, tools, question, maxSteps: Number(va
     case 'tool_end':
       console.error(dim(`  ${ev.ok ? '✓' : '✗'} ${ev.ms} ms${ev.ok ? '' : ` ${JSON.stringify(ev.result).slice(0, 200)}`}`));
       break;
+    case 'grounding':
+      console.error(styleText('yellow', `\n↺ answer discarded: ${ev.reason}`));
+      break;
     case 'done': {
       const u = ev.usage;
       console.error(

@@ -17,7 +17,7 @@ function fakeContext() {
         calls.push(q);
         return {
           total: 1,
-          artists: [{ mbid: MBID, name: 'Velvet Pyre', type: 'Group', country: 'BR', area: 'Curitiba', formed: '2019', disbanded: null, disambiguation: null, tags: ['stoner doom'], source: `https://musicbrainz.org/artist/${MBID}` }],
+          artists: [{ mbid: MBID, name: 'Velvet Pyre', type: 'Group', country: 'BR', area: 'Brazil', formedIn: 'Curitiba', formed: '2019', disbanded: null, disambiguation: null, tags: ['stoner doom'], source: `https://musicbrainz.org/artist/${MBID}` }],
         };
       },
       async getArtist() {
@@ -77,7 +77,7 @@ describe('MCP server', () => {
     const { client, calls } = await connect();
     const r = await client.callTool({ name: 'search_artists', arguments: { tags: ['doom metal'], country: 'BR' } });
     expect(r.isError).toBeFalsy();
-    expect(JSON.parse(text(r))).toMatchObject({ total: 1, artists: [{ name: 'Velvet Pyre', area: 'Curitiba', source: expect.stringContaining(MBID) }] });
+    expect(JSON.parse(text(r))).toMatchObject({ total: 1, artists: [{ name: 'Velvet Pyre', formedIn: 'Curitiba', source: expect.stringContaining(MBID) }] });
     expect(calls).toEqual([{ tags: ['doom metal'], country: 'BR', limit: 15 }]);
   });
 

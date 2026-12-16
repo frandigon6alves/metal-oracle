@@ -57,6 +57,15 @@ describe('runTool', () => {
     expect(artists.every((a) => a.tags.length <= 6 && a.source.startsWith('https://musicbrainz.org/artist/'))).toBe(true);
   });
 
+  it('search_artists points to get_artist for links and flags thin tag coverage', async () => {
+    const { ctx: c } = ctx([{ body: fixture('mb-artist-search.json') }, { body: fixture('mb-artist-search.json') }]);
+    const byTag = (await runTool('search_artists', { tags: ['doom metal'], country: 'BR' }, c)).result as { note: string };
+    expect(byTag.note).toMatch(/Call get_artist/);
+    expect(byTag.note).toMatch(/Only 13 artist\(s\) carry all these tags.*likely incomplete/);
+    const byName = (await runTool('search_artists', { name: 'Fossilization' }, c)).result as { note: string };
+    expect(byName.note).not.toMatch(/likely incomplete/);
+  });
+
   it('search_setlists without region returns one page of concerts without songs', async () => {
     const { ctx: c, sfmCalls } = ctx([], [{ body: fixture('setlistfm-search.json') }]);
     const r = await runTool('search_setlists', { artistMbid: MBID, year: 2026 }, c);

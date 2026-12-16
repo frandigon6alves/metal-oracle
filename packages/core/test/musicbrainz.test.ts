@@ -52,6 +52,17 @@ describe('MusicBrainz client', () => {
     expect(a.links).toContainEqual({ type: 'bandcamp', url: 'https://fossilization.bandcamp.com/' });
   });
 
+  it('keeps where a band formed apart from where it is based', async () => {
+    const { mb: client } = mb([{ body: fixture('mb-artist-lookup.json') }]);
+    const a = await client.getArtist('7b0b9a3e-0000-4000-8000-000000000000');
+    expect(a.formedIn).toBe('São Paulo');
+  });
+
+  it('answers a guessed id with how to get a real one', async () => {
+    const { mb: client } = mb([{ status: 404, body: { error: 'Not Found' } }]);
+    await expect(client.getArtist('d585f65f-555e-4f5e-8f5e-5f5e5f5e5f5e')).rejects.toThrow('search by name first, never guess an id');
+  });
+
   it('needs a contact for the User-Agent', () => {
     expect(() => createMusicBrainz({ contact: '' })).toThrow('contact');
   });

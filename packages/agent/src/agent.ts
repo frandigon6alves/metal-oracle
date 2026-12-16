@@ -7,6 +7,8 @@ export type AgentEvent =
   | { type: 'text'; delta: string }
   | { type: 'tool_start'; id: string; name: string; input: unknown }
   | { type: 'tool_end'; id: string; name: string; ok: boolean; ms: number; result: unknown }
+  /** An answer was thrown away because it was not grounded in tool results; the model tries again. */
+  | { type: 'grounding'; reason: string }
   | {
       type: 'done';
       answer: string;
@@ -61,6 +63,7 @@ export async function* runAgent(opts: AgentOptions): AsyncGenerator<AgentEvent> 
     messages,
   });
 
+  let corrected = false;
   try {
     for (let step = 1; step <= maxSteps; step++) {
       if (signal?.aborted) throw new Error('aborted');
@@ -83,6 +86,14 @@ export async function* runAgent(opts: AgentOptions): AsyncGenerator<AgentEvent> 
 
       // Never run tools from a turn that was cut off or refused: their input may be incomplete.
       if (reply.stop !== 'tool_use' || reply.message.toolCalls.length === 0) {
+        // One correction per question: small models answer famous-band questions from memory.
+        const problem = reply.stop === 'end' && !corrected && step < maxSteps ? ungrounded(reply.message.text, messages) : null;
+        if (problem) {
+          corrected = true;
+          yield { type: 'grounding', reason: problem.reason };
+          messages.push({ role: 'user', content: problem.instruction });
+          continue;
+        }
         yield done(reply.message.text, reply.stop === 'tool_use' ? 'end' : reply.stop, step);
         return;
       }
@@ -103,6 +114,34 @@ export async function* runAgent(opts: AgentOptions): AsyncGenerator<AgentEvent> 
   } catch (e) {
     yield { type: 'error', message: e instanceof Error ? e.message : String(e) };
   }
+}
+
+const SOURCE_LINK = /https?:\/\/(?:www\.)?(?:musicbrainz\.org|setlist\.fm)\/[^\s)\]>"'`]*/gi;
+
+/**
+ * Checks an answer against the conversation in code, so no model has to be trusted to follow the
+ * prompt: an answer with no tool result behind it, or a source link that no tool returned, is not grounded.
+ */
+export function ungrounded(answer: string, messages: AgentMessage[]): { reason: string; instruction: string } | null {
+  const results = messages.flatMap((m) => (m.role === 'tool' ? m.results.map((r) => r.content) : []));
+  if (results.length === 0) {
+    return {
+      reason: 'answered without calling a tool',
+      instruction:
+        'Your previous answer was not shown to the user: you called no tool, so nothing in it comes from the data. ' +
+        'Call the tools you need now and answer only from their results. If no tool can answer this, say so in one sentence.',
+    };
+  }
+  const invented = [...new Set([...answer.matchAll(SOURCE_LINK)].map((m) => m[0].replace(/[.,;:!?]+$/, '')))].filter(
+    (url) => !results.some((r) => r.includes(url)),
+  );
+  if (invented.length === 0) return null;
+  return {
+    reason: `cited ${invented.length} link(s) no tool returned`,
+    instruction:
+      `Your previous answer was not shown to the user: these links are not in any tool result: ${invented.join(', ')}. ` +
+      'Answer again using only facts and links from the tool results, and call tools if you need more.',
+  };
 }
 
 export function costOf(u: Required<Usage>, price: Provider['price']): number {

@@ -33,6 +33,11 @@ function noMatch(search: Record<string, unknown>): string {
 
 /** Put in every concert list: small models otherwise invent the songs instead of fetching them. */
 const SONGS_NOT_INCLUDED = 'Song names are not in this list. Call get_setlist with a concert id to get them.';
+const LINKS_NOT_INCLUDED = 'Official sites, Bandcamp and social links are not in this list. Call get_artist with an mbid to get them.';
+/** Below this many matches, a search by tag is probably missing bands that were never tagged. */
+const FEW_TAGGED = 20;
+const thinTags = (n: number) =>
+  `Only ${n} artist(s) carry all these tags. Community tags are sparse and many bands have none: tell the user this list is likely incomplete.`;
 
 export const searchArtists = tool({
   name: 'search_artists',
@@ -50,13 +55,16 @@ export const searchArtists = tool({
   }),
   async run(input, { musicbrainz }) {
     const { total, artists } = await musicbrainz.searchArtists(input);
+    const notes = [LINKS_NOT_INCLUDED, ...(input.tags?.length && total < FEW_TAGGED ? [thinTags(total)] : [])];
     return {
       total,
+      note: notes.join(' '),
       artists: artists.map((a) => ({
         mbid: a.mbid,
         name: a.name,
         country: a.country,
         area: a.area,
+        formedIn: a.formedIn,
         formed: a.formed,
         disbanded: a.disbanded,
         tags: a.tags.slice(0, 6),
@@ -68,7 +76,8 @@ export const searchArtists = tool({
 
 export const getArtist = tool({
   name: 'get_artist',
-  description: 'Details of one artist by MusicBrainz id: area, formation, all tags and links (Bandcamp, official site, socials).',
+  description:
+    'Details of one artist by MusicBrainz id (the mbid from a search_artists result): area, formation, all tags and links (Bandcamp, official site, socials).',
   input: z.object({ mbid: z.uuid() }),
   async run({ mbid }, { musicbrainz }) {
     return musicbrainz.getArtist(mbid);

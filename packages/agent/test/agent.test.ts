@@ -80,7 +80,7 @@ describe('runAgent', () => {
     await collect(runAgent({ provider, tools: fakeTools().ctx, question: 'q', maxToolResultChars: 40, today }));
     const msg = requests[1]!.messages.at(-1);
     const content = msg?.role === 'tool' ? msg.results[0]!.content : '';
-    expect(content.startsWith('{"total":1,"artists":[{"mbid":"00000000')).toBe(true);
+    expect(content.startsWith('{"total":1,"note":"Official sites')).toBe(true);
     expect(content).toMatch(/\[truncated: \d+ more characters/);
   });
 
@@ -95,5 +95,46 @@ describe('runAgent', () => {
     ac.abort();
     const aborted = await collect(runAgent({ provider, tools: fakeTools().ctx, question: 'q', signal: ac.signal, today }));
     expect(aborted).toEqual([{ type: 'error', message: 'aborted' }]);
+  });
+});
+
+describe('grounding guard', () => {
+  const link = 'https://musicbrainz.org/artist/00000000-0000-4000-8000-000000000001';
+
+  it('discards an answer given without any tool call and makes the model use its tools', async () => {
+    const { provider, requests } = scriptedProvider([
+      { text: 'Sepultura formed in Brasília in 1984.' },
+      { toolCalls: [search] },
+      { text: `Velvet Pyre (2016) ${link}` },
+    ]);
+    const events = await collect(runAgent({ provider, tools: fakeTools().ctx, question: 'doom from Brazil?', today }));
+
+    expect(events.filter((e) => e.type === 'grounding')).toEqual([{ type: 'grounding', reason: 'answered without calling a tool' }]);
+    const nudge = requests[1]!.messages.at(-1);
+    expect(nudge?.role === 'user' && nudge.content).toContain('called no tool');
+    expect(done(events)).toMatchObject({ answer: `Velvet Pyre (2016) ${link}`, stop: 'end', steps: 3 });
+  });
+
+  it('discards an answer citing a source link that no tool returned', async () => {
+    const fake = 'https://musicbrainz.org/artist/5844544-3f8d-4d6e';
+    const { provider, requests } = scriptedProvider([
+      { toolCalls: [search] },
+      { text: `Velvet Pyre ${link}. Also Sepultura (${fake}).` },
+      { text: `Velvet Pyre ${link}.` },
+    ]);
+    const events = await collect(runAgent({ provider, tools: fakeTools().ctx, question: 'doom from Brazil?', today }));
+
+    expect(events.find((e) => e.type === 'grounding')).toEqual({ type: 'grounding', reason: 'cited 1 link(s) no tool returned' });
+    const nudge = requests[2]!.messages.at(-1);
+    expect(nudge?.role === 'user' && nudge.content).toContain(fake);
+    expect(nudge?.role === 'user' && nudge.content).not.toContain(link);
+    expect(done(events).answer).toBe(`Velvet Pyre ${link}.`);
+  });
+
+  it('corrects once, then accepts the answer', async () => {
+    const { provider } = scriptedProvider([{ text: 'Hello!' }, { text: 'Hello! Ask me about a band.' }]);
+    const events = await collect(runAgent({ provider, tools: fakeTools().ctx, question: 'hi', today }));
+    expect(events.filter((e) => e.type === 'grounding')).toHaveLength(1);
+    expect(done(events)).toMatchObject({ answer: 'Hello! Ask me about a band.', steps: 2 });
   });
 });

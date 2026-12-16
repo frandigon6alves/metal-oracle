@@ -49,6 +49,7 @@ export function fakeTools() {
               type: 'Group',
               country: 'BR',
               area: 'Brazil',
+              formedIn: 'Curitiba',
               formed: '2016',
               disbanded: null,
               disambiguation: null,

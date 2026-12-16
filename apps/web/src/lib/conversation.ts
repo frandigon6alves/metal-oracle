@@ -107,6 +107,9 @@ function applyEvent(state: Conversation, id: string, ev: ServerEvent): Conversat
           ...t,
           tools: t.tools.map((r) => (r.id === ev.id && r.status === 'running' ? { ...r, status: ev.ok ? 'ok' : 'error', ms: ev.ms, result: ev.result } : r)),
         };
+      case 'grounding':
+        // The discarded answer is cleared by the next `step`.
+        return t;
       case 'error':
         return { ...t, status: 'error', error: ev.message, tools: settleRunning(t.tools) };
     }

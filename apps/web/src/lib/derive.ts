@@ -61,7 +61,8 @@ function toBand(a: Obj): BandCard | null {
     mbid,
     name,
     country: str(a.country),
-    area: str(a.area),
+    // The city a band formed in says more than the country it is based in.
+    area: str(a.formedIn) ?? str(a.area),
     formed: str(a.formed),
     tags: arr(a.tags).filter((t): t is string => typeof t === 'string'),
     source: str(a.source) ?? `https://musicbrainz.org/artist/${mbid}`,
