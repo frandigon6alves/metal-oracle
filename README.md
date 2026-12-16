@@ -10,11 +10,14 @@ the agent made visible.
 | Milestone | State |
 |---|---|
 | 1. Core: MusicBrainz and setlist.fm clients, tools | Done |
-| 2. Agent loop (local model via Ollama, Claude) | Done |
+| 2. Agent loop (free local model via Ollama) | Done |
 | 3. Web app (chat, tool-call timeline, EN/ES) | Done |
 | 4. MCP server | Done |
-| 5. Evals in CI | Next |
+| 5. Evals | Next |
 | 6. Polish and deploy | Planned |
+
+Evals on the local model (qwen3:8b): <!-- eval-score -->37/39 checks (95%), 8/9 questions fully right<!-- /eval-score -->. See
+[evals/REPORT.md](evals/REPORT.md).
 
 ## Develop
 
@@ -30,8 +33,11 @@ Ask from the terminal. By default it runs a free local model through [Ollama](ht
 ```sh
 ollama pull qwen3:8b
 pnpm --filter @metal-oracle/agent ask "Doom metal bands from Brazil formed after 2015"
-pnpm --filter @metal-oracle/agent ask --provider anthropic "..."   # Claude: ANTHROPIC_API_KEY or `ant auth login`
 ```
+
+Everything runs at no cost: the model runs on your machine and both music APIs are free. A Claude
+adapter exists as an option (`--provider anthropic`, needs `ANTHROPIC_API_KEY`) but nothing
+depends on it.
 
 Tool calls, steps, time, tokens and cost go to stderr; the answer goes to stdout.
 
@@ -40,6 +46,14 @@ Or open the web app at http://localhost:3000 (English at `/en`, Spanish at `/es`
 ```sh
 pnpm dev
 pnpm e2e   # Playwright, desktop and phone, against a mocked answer stream
+```
+
+Run the evals (a few minutes on the local model; recorded API answers, no cost):
+
+```sh
+pnpm eval                      # every question
+pnpm eval --case brazil-doom   # one question
+pnpm eval --mode replay        # no network at all
 ```
 
 Or use the tools from Claude Desktop or Claude Code through the MCP server: see

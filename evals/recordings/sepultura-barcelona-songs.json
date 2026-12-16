@@ -1,0 +1,1422 @@
+{
+ "https://api.setlist.fm/rest/1.0/search/setlists?artistName=Sepultura&cityName=Barcelona&p=1": {
+  "status": 200,
+  "body": {
+   "type": "setlists",
+   "itemsPerPage": 20,
+   "page": 1,
+   "total": 15,
+   "setlist": [
+    {
+     "id": "53be6b71",
+     "versionId": "g4be747da",
+     "eventDate": "12-11-2022",
+     "lastUpdated": "2022-11-13T00:33:11.780+0000",
+     "artist": {
+      "mbid": "1d93c839-22e7-4f76-ad84-d27039efc048",
+      "name": "Sepultura",
+      "sortName": "Sepultura",
+      "disambiguation": "",
+      "url": "https://www.setlist.fm/setlists/sepultura-bd699d6.html"
+     },
+     "venue": {
+      "id": "2bd61c56",
+      "name": "Sala 2",
+      "city": {
+       "id": "3128760",
+       "name": "Barcelona",
+       "state": "Catalonia",
+       "stateCode": "56",
+       "coords": {
+        "lat": 41.3887868890716,
+        "long": 2.15898513793945
+       },
+       "country": {
+        "code": "ES",
+        "name": "Spain"
+       }
+      },
+      "url": "https://www.setlist.fm/venue/sala-2-barcelona-spain-2bd61c56.html"
+     },
+     "tour": {
+      "name": "Quadra"
+     },
+     "sets": {
+      "set": [
+       {
+        "song": [
+         {
+          "name": "War Pigs",
+          "tape": true,
+          "cover": {
+           "mbid": "5182c1d9-c7d2-4dad-afa0-ccfeada921a8",
+           "name": "Black Sabbath",
+           "sortName": "Black Sabbath",
+           "disambiguation": "English heavy metal band",
+           "url": "https://www.setlist.fm/setlists/black-sabbath-33d6806d.html"
+          }
+         },
+         {
+          "name": "Polícia",
+          "tape": true,
+          "cover": {
+           "mbid": "c1a669b9-30f4-4171-a2a9-a15d9461ca04",
+           "name": "Titãs",
+           "sortName": "Titãs",
+           "disambiguation": "",
+           "url": "https://www.setlist.fm/setlists/titas-63d6d233.html"
+          }
+         },
+         {
+          "name": "Isolation"
+         },
+         {
+          "name": "Territory"
+         },
+         {
+          "name": "Means to an End"
+         },
+         {
+          "name": "Capital Enslavement"
+         },
+         {
+          "name": "Kairos"
+         },
+         {
+          "name": "Propaganda"
+         },
+         {
+          "name": "Guardians of Earth"
+         },
+         {
+          "name": "Last Time"
+         },
+         {
+          "name": "Cut-Throat"
+         },
+         {
+          "name": "Dead Embryonic Cells"
+         },
+         {
+          "name": "Machine Messiah"
+         },
+         {
+          "name": "Infected Voice"
+         },
+         {
+          "name": "Agony of Defeat",
+          "info": "In the middle of the song the show stopped due to someone spilling water/beer on the soundboard."
+         }
+        ]
+       },
+       {
+        "encore": 1,
+        "song": [
+         {
+          "name": "Refuse/Resist",
+          "info": "After 15m and a soundcheck the show was resumed"
+         },
+         {
+          "name": "Arise"
+         },
+         {
+          "name": "Ratamahatta"
+         },
+         {
+          "name": "Roots Bloody Roots"
+         }
+        ]
+       }
+      ]
+     },
+     "url": "https://www.setlist.fm/setlist/sepultura/2022/sala-2-barcelona-spain-53be6b71.html"
+    },
+    {
+     "id": "73e43a09",
+     "versionId": "6b594a32",
+     "eventDate": "02-07-2017",
+     "lastUpdated": "2017-07-06T21:26:14.376+0000",
+     "artist": {
+      "mbid": "1d93c839-22e7-4f76-ad84-d27039efc048",
+      "name": "Sepultura",
+      "sortName": "Sepultura",
+      "disambiguation": "",
+      "url": "https://www.setlist.fm/setlists/sepultura-bd699d6.html"
+     },
+     "venue": {
+      "id": "3bd4246c",
+      "name": "Parc de Can Zam",
+      "city": {
+       "id": "3109981",
+       "name": "Santa Coloma de Gramenet",
+       "state": "Catalonia",
+       "stateCode": "56",
+       "coords": {
+        "lat": 41.4515243040983,
+        "long": 2.20810174942017
+       },
+       "country": {
+        "code": "ES",
+        "name": "Spain"
+       }
+      },
+      "url": "https://www.setlist.fm/venue/parc-de-can-zam-santa-coloma-de-gramenet-spain-3bd4246c.html"
+     },
+     "tour": {
+      "name": "Machine Messiah World Tour"
+     },
+     "sets": {
+      "set": [
+       {
+        "song": [
+         {
+          "name": "",
+          "tape": true
+         },
+         {
+          "name": "I Am the Enemy"
+         },
+         {
+          "name": "Phantom Self"
+         },
+         {
+          "name": "Kairos"
+         },
+         {
+          "name": "Desperate Cry"
+         },
+         {
+          "name": "Sworn Oath"
+         },
+         {
+          "name": "Inner Self"
+         },
+         {
+          "name": "Iceberg Dances"
+         },
+         {
+          "name": "Resistant Parasites"
+         },
+         {
+          "name": "Territory"
+         },
+         {
+          "name": "Refuse/Resist"
+         },
+         {
+          "name": "Ratamahatta"
+         },
+         {
+          "name": "Roots Bloody Roots"
+         }
+        ]
+       }
+      ]
+     },
+     "url": "https://www.setlist.fm/setlist/sepultura/2017/parc-de-can-zam-santa-coloma-de-gramenet-spain-73e43a09.html"
+    },
+    {
+     "id": "33f9b02d",
+     "versionId": "3b5130a8",
+     "eventDate": "23-02-2017",
+     "lastUpdated": "2017-02-24T18:13:19.136+0000",
+     "artist": {
+      "mbid": "1d93c839-22e7-4f76-ad84-d27039efc048",
+      "name": "Sepultura",
+      "sortName": "Sepultura",
+      "disambiguation": "",
+      "url": "https://www.setlist.fm/setlists/sepultura-bd699d6.html"
+     },
+     "venue": {
+      "id": "4bd6376a",
+      "name": "Razzmatazz",
+      "city": {
+       "id": "3128760",
+       "name": "Barcelona",
+       "state": "Catalonia",
+       "stateCode": "56",
+       "coords": {
+        "lat": 41.3887868890716,
+        "long": 2.15898513793945
+       },
+       "country": {
+        "code": "ES",
+        "name": "Spain"
+       }
+      },
+      "url": "https://www.setlist.fm/venue/razzmatazz-barcelona-spain-4bd6376a.html"
+     },
+     "tour": {
+      "name": "Machine Messiah World Tour"
+     },
+     "sets": {
+      "set": [
+       {
+        "song": [
+         {
+          "name": "I Am the Enemy"
+         },
+         {
+          "name": "Phantom Self"
+         },
+         {
+          "name": "Choke"
+         },
+         {
+          "name": "Desperate Cry"
+         },
+         {
+          "name": "Alethea"
+         },
+         {
+          "name": "Sworn Oath"
+         },
+         {
+          "name": "Inner Self"
+         },
+         {
+          "name": "Resistant Parasites"
+         },
+         {
+          "name": "Refuse/Resist"
+         },
+         {
+          "name": "Arise"
+         },
+         {
+          "name": "Ratamahatta"
+         },
+         {
+          "name": "Roots Bloody Roots"
+         }
+        ]
+       }
+      ]
+     },
+     "url": "https://www.setlist.fm/setlist/sepultura/2017/razzmatazz-barcelona-spain-33f9b02d.html"
+    },
+    {
+     "id": "2bc28876",
+     "versionId": "g536fab35",
+     "eventDate": "26-02-2014",
+     "lastUpdated": "2025-12-23T03:23:35.295+0000",
+     "artist": {
+      "mbid": "1d93c839-22e7-4f76-ad84-d27039efc048",
+      "name": "Sepultura",
+      "sortName": "Sepultura",
+      "disambiguation": "",
+      "url": "https://www.setlist.fm/setlists/sepultura-bd699d6.html"
+     },
+     "venue": {
+      "id": "13d71995",
+      "name": "Sala 1",
+      "city": {
+       "id": "3120619",
+       "name": "L'Hospitalet de Llobregat",
+       "state": "Catalonia",
+       "stateCode": "56",
+       "coords": {
+        "lat": 41.36,
+        "long": 2.1
+       },
+       "country": {
+        "code": "ES",
+        "name": "Spain"
+       }
+      },
+      "url": "https://www.setlist.fm/venue/sala-1-lhospitalet-de-llobregat-spain-13d71995.html"
+     },
+     "tour": {
+      "name": "The Mediator Between Head and Hands Must Be the Heart"
+     },
+     "sets": {
+      "set": [
+       {
+        "song": [
+         {
+          "name": "Trauma of War"
+         },
+         {
+          "name": "The Vatican"
+         },
+         {
+          "name": "Kairos"
+         },
+         {
+          "name": "Propaganda"
+         },
+         {
+          "name": "Impending Doom"
+         },
+         {
+          "name": "Manipulation of Tragedy"
+         },
+         {
+          "name": "Convicted in Life"
+         },
+         {
+          "name": "Dusted"
+         },
+         {
+          "name": "The Age of the Atheist"
+         },
+         {
+          "name": "Desperate Cry"
+         },
+         {
+          "name": "The Hunt",
+          "cover": {
+           "mbid": "e60e1f0b-1e8c-45e7-9d4a-222db9cb34f7",
+           "name": "New Model Army",
+           "sortName": "New Model Army",
+           "disambiguation": "80s punk/goth rock",
+           "url": "https://www.setlist.fm/setlists/new-model-army-3d609e7.html"
+          }
+         },
+         {
+          "name": "Spectrum"
+         },
+         {
+          "name": "Da lama ao caos",
+          "cover": {
+           "mbid": "83f2ef30-7fdf-4348-93d3-156f79045fc0",
+           "name": "Chico Science & Nação Zumbi",
+           "sortName": "Chico Science & Nação Zumbi",
+           "disambiguation": "",
+           "url": "https://www.setlist.fm/setlists/chico-science-and-nacao-zumbi-13dfc18d.html"
+          }
+         },
+         {
+          "name": "Inner Self"
+         },
+         {
+          "name": "Territory"
+         },
+         {
+          "name": "Refuse/Resist"
+         },
+         {
+          "name": "Arise"
+         }
+        ]
+       },
+       {
+        "encore": 1,
+        "song": [
+         {
+          "name": "Roots Bloody Roots"
+         }
+        ]
+       }
+      ]
+     },
+     "url": "https://www.setlist.fm/setlist/sepultura/2014/sala-1-lhospitalet-de-llobregat-spain-2bc28876.html"
+    },
+    {
+     "id": "bd8292a",
+     "versionId": "33742c45",
+     "eventDate": "26-07-2009",
+     "lastUpdated": "2018-03-09T04:07:22.658+0000",
+     "artist": {
+      "mbid": "1d93c839-22e7-4f76-ad84-d27039efc048",
+      "name": "Sepultura",
+      "sortName": "Sepultura",
+      "disambiguation": "",
+      "url": "https://www.setlist.fm/setlists/sepultura-bd699d6.html"
+     },
+     "venue": {
+      "id": "3d61d8b",
+      "name": "Sala Apolo",
+      "city": {
+       "id": "3128760",
+       "name": "Barcelona",
+       "state": "Catalonia",
+       "stateCode": "56",
+       "coords": {
+        "lat": 41.3887868890716,
+        "long": 2.15898513793945
+       },
+       "country": {
+        "code": "ES",
+        "name": "Spain"
+       }
+      },
+      "url": "https://www.setlist.fm/venue/sala-apolo-barcelona-spain-3d61d8b.html"
+     },
+     "tour": {
+      "name": "A-Lex"
+     },
+     "sets": {
+      "set": []
+     },
+     "url": "https://www.setlist.fm/setlist/sepultura/2009/sala-apolo-barcelona-spain-bd8292a.html"
+    },
+    {
+     "id": "13d829b9",
+     "versionId": "33a89c21",
+     "eventDate": "14-08-2007",
+     "lastUpdated": "2016-09-19T12:59:00.000+0000",
+     "artist": {
+      "mbid": "1d93c839-22e7-4f76-ad84-d27039efc048",
+      "name": "Sepultura",
+      "sortName": "Sepultura",
+      "disambiguation": "",
+      "url": "https://www.setlist.fm/setlists/sepultura-bd699d6.html"
+     },
+     "venue": {
+      "id": "5bd7b74c",
+      "name": "La [2] de Apolo",
+      "city": {
+       "id": "3128760",
+       "name": "Barcelona",
+       "state": "Catalonia",
+       "stateCode": "56",
+       "coords": {
+        "lat": 41.3887868890716,
+        "long": 2.15898513793945
+       },
+       "country": {
+        "code": "ES",
+        "name": "Spain"
+       }
+      },
+      "url": "https://www.setlist.fm/venue/la-2-de-apolo-barcelona-spain-5bd7b74c.html"
+     },
+     "tour": {
+      "name": "Dante XXI"
+     },
+     "sets": {
+      "set": [
+       {
+        "song": [
+         {
+          "name": "Lost",
+          "tape": true
+         },
+         {
+          "name": "Dark Wood of Error"
+         },
+         {
+          "name": "Refuse/Resist"
+         },
+         {
+          "name": "Convicted in Life"
+         },
+         {
+          "name": "False"
+         },
+         {
+          "name": "Dead Embryonic Cells"
+         },
+         {
+          "name": "Sepulnation"
+         },
+         {
+          "name": "Limbo",
+          "tape": true
+         },
+         {
+          "name": "Ostia"
+         },
+         {
+          "name": "Crown & Miter"
+         },
+         {
+          "name": "Desperate Cry / Escape to the Void"
+         },
+         {
+          "name": "Spit"
+         },
+         {
+          "name": "Boycott"
+         },
+         {
+          "name": "Bullet the Blue Sky",
+          "cover": {
+           "mbid": "a3cb23fc-acd3-4ce0-8f36-1e5aa6a18432",
+           "name": "U2",
+           "sortName": "U2",
+           "disambiguation": "Irish rock band",
+           "url": "https://www.setlist.fm/setlists/u2-23d6b80f.html"
+          }
+         },
+         {
+          "name": "Troops of Doom"
+         },
+         {
+          "name": "Beneath the Remains"
+         },
+         {
+          "name": "Territory"
+         },
+         {
+          "name": "Slave New World"
+         },
+         {
+          "name": "Orgasmatron",
+          "cover": {
+           "mbid": "57961a97-3796-4bf7-9f02-a985a8979ae9",
+           "name": "Motörhead",
+           "sortName": "Motörhead",
+           "disambiguation": "",
+           "url": "https://www.setlist.fm/setlists/motorhead-33d68059.html"
+          }
+         },
+         {
+          "name": "Arise"
+         }
+        ]
+       },
+       {
+        "encore": 1,
+        "song": [
+         {
+          "name": "Kaiowas"
+         },
+         {
+          "name": "Biotech Is Godzilla"
+         },
+         {
+          "name": "Come Back Alive"
+         },
+         {
+          "name": "Roots Bloody Roots"
+         }
+        ]
+       }
+      ]
+     },
+     "url": "https://www.setlist.fm/setlist/sepultura/2007/la-2-de-apolo-barcelona-spain-13d829b9.html"
+    },
+    {
+     "id": "23c3d8d3",
+     "versionId": "g4bec8bca",
+     "eventDate": "04-04-2006",
+     "lastUpdated": "2023-02-23T09:00:00.224+0000",
+     "artist": {
+      "mbid": "1d93c839-22e7-4f76-ad84-d27039efc048",
+      "name": "Sepultura",
+      "sortName": "Sepultura",
+      "disambiguation": "",
+      "url": "https://www.setlist.fm/setlists/sepultura-bd699d6.html"
+     },
+     "venue": {
+      "id": "4bd6376a",
+      "name": "Razzmatazz",
+      "city": {
+       "id": "3128760",
+       "name": "Barcelona",
+       "state": "Catalonia",
+       "stateCode": "56",
+       "coords": {
+        "lat": 41.3887868890716,
+        "long": 2.15898513793945
+       },
+       "country": {
+        "code": "ES",
+        "name": "Spain"
+       }
+      },
+      "url": "https://www.setlist.fm/venue/razzmatazz-barcelona-spain-4bd6376a.html"
+     },
+     "tour": {
+      "name": "Dante XXI"
+     },
+     "sets": {
+      "set": [
+       {
+        "song": [
+         {
+          "name": "Dark Wood of Error"
+         },
+         {
+          "name": "Refuse/Resist"
+         },
+         {
+          "name": "Convicted in Life"
+         },
+         {
+          "name": "False"
+         },
+         {
+          "name": "Slave New World"
+         },
+         {
+          "name": "Troops of Doom"
+         },
+         {
+          "name": "Buried Words"
+         },
+         {
+          "name": "Choke"
+         },
+         {
+          "name": "Breed Apart"
+         },
+         {
+          "name": "Beneath the Remains"
+         },
+         {
+          "name": "Come Back Alive"
+         },
+         {
+          "name": "Roots Bloody Roots"
+         }
+        ]
+       }
+      ]
+     },
+     "url": "https://www.setlist.fm/setlist/sepultura/2006/razzmatazz-barcelona-spain-23c3d8d3.html"
+    },
+    {
+     "id": "2bc3d812",
+     "versionId": "g43bc879b",
+     "eventDate": "07-06-2004",
+     "lastUpdated": "2024-04-23T09:38:15.718+0000",
+     "artist": {
+      "mbid": "1d93c839-22e7-4f76-ad84-d27039efc048",
+      "name": "Sepultura",
+      "sortName": "Sepultura",
+      "disambiguation": "",
+      "url": "https://www.setlist.fm/setlists/sepultura-bd699d6.html"
+     },
+     "venue": {
+      "id": "2bd61c56",
+      "name": "Sala 2",
+      "city": {
+       "id": "3128760",
+       "name": "Barcelona",
+       "state": "Catalonia",
+       "stateCode": "56",
+       "coords": {
+        "lat": 41.3887868890716,
+        "long": 2.15898513793945
+       },
+       "country": {
+        "code": "ES",
+        "name": "Spain"
+       }
+      },
+      "url": "https://www.setlist.fm/venue/sala-2-barcelona-spain-2bd61c56.html"
+     },
+     "tour": {
+      "name": "Roorback"
+     },
+     "sets": {
+      "set": [
+       {
+        "song": [
+         {
+          "name": "Apes of God"
+         },
+         {
+          "name": "Slave New World"
+         },
+         {
+          "name": "Biotech Is Godzilla"
+         },
+         {
+          "name": "Attitude"
+         },
+         {
+          "name": "Godless"
+         },
+         {
+          "name": "Choke"
+         },
+         {
+          "name": "Corrupted"
+         },
+         {
+          "name": "Desperate Cry / Inner Self"
+         },
+         {
+          "name": "Messiah",
+          "cover": {
+           "mbid": "66f561b1-a9d6-4656-a226-6b63384869e7",
+           "name": "Hellhammer",
+           "sortName": "Hellhammer",
+           "disambiguation": "Swiss / extreme black metal band",
+           "url": "https://www.setlist.fm/setlists/hellhammer-6bd4ae6a.html"
+          }
+         },
+         {
+          "name": "Mind War"
+         },
+         {
+          "name": "Troops of Doom"
+         },
+         {
+          "name": "Refuse/Resist"
+         },
+         {
+          "name": "Territory"
+         },
+         {
+          "name": "Bullet the Blue Sky",
+          "cover": {
+           "mbid": "a3cb23fc-acd3-4ce0-8f36-1e5aa6a18432",
+           "name": "U2",
+           "sortName": "U2",
+           "disambiguation": "Irish rock band",
+           "url": "https://www.setlist.fm/setlists/u2-23d6b80f.html"
+          }
+         },
+         {
+          "name": "Against"
+         },
+         {
+          "name": "Arise"
+         },
+         {
+          "name": "Dead Embryonic Cells",
+          "info": "Second part only"
+         },
+         {
+          "name": "Kaiowas"
+         }
+        ]
+       },
+       {
+        "encore": 1,
+        "song": [
+         {
+          "name": "Come Back Alive"
+         },
+         {
+          "name": "Roots Bloody Roots"
+         }
+        ]
+       }
+      ]
+     },
+     "url": "https://www.setlist.fm/setlist/sepultura/2004/sala-2-barcelona-spain-2bc3d812.html"
+    },
+    {
+     "id": "43c97ffb",
+     "versionId": "63a89e7f",
+     "eventDate": "22-05-2001",
+     "lastUpdated": "2016-09-19T13:00:50.000+0000",
+     "artist": {
+      "mbid": "1d93c839-22e7-4f76-ad84-d27039efc048",
+      "name": "Sepultura",
+      "sortName": "Sepultura",
+      "disambiguation": "",
+      "url": "https://www.setlist.fm/setlists/sepultura-bd699d6.html"
+     },
+     "venue": {
+      "id": "4bd6376a",
+      "name": "Razzmatazz",
+      "city": {
+       "id": "3128760",
+       "name": "Barcelona",
+       "state": "Catalonia",
+       "stateCode": "56",
+       "coords": {
+        "lat": 41.3887868890716,
+        "long": 2.15898513793945
+       },
+       "country": {
+        "code": "ES",
+        "name": "Spain"
+       }
+      },
+      "url": "https://www.setlist.fm/venue/razzmatazz-barcelona-spain-4bd6376a.html"
+     },
+     "tour": {
+      "name": "Sepulnation"
+     },
+     "sets": {
+      "set": []
+     },
+     "url": "https://www.setlist.fm/setlist/sepultura/2001/razzmatazz-barcelona-spain-43c97ffb.html"
+    },
+    {
+     "id": "3d9b9fb",
+     "versionId": "g5bec8fc4",
+     "eventDate": "31-03-1999",
+     "lastUpdated": "2023-02-23T04:51:23.527+0000",
+     "artist": {
+      "mbid": "1d93c839-22e7-4f76-ad84-d27039efc048",
+      "name": "Sepultura",
+      "sortName": "Sepultura",
+      "disambiguation": "",
+      "url": "https://www.setlist.fm/setlists/sepultura-bd699d6.html"
+     },
+     "venue": {
+      "id": "33d01491",
+      "name": "Sala Zeleste",
+      "city": {
+       "id": "3128760",
+       "name": "Barcelona",
+       "state": "Catalonia",
+       "stateCode": "56",
+       "coords": {
+        "lat": 41.3887868890716,
+        "long": 2.15898513793945
+       },
+       "country": {
+        "code": "ES",
+        "name": "Spain"
+       }
+      },
+      "url": "https://www.setlist.fm/venue/sala-zeleste-barcelona-spain-33d01491.html"
+     },
+     "tour": {
+      "name": "Fight Against"
+     },
+     "sets": {
+      "set": [
+       {
+        "song": [
+         {
+          "name": "Against"
+         },
+         {
+          "name": "Choke"
+         },
+         {
+          "name": "Spit"
+         },
+         {
+          "name": "Rumors"
+         },
+         {
+          "name": "Slave New World"
+         },
+         {
+          "name": "Attitude"
+         },
+         {
+          "name": "Old Earth"
+         },
+         {
+          "name": "Floaters in Mud"
+         },
+         {
+          "name": "Biotech Is Godzilla"
+         },
+         {
+          "name": "Arise"
+         },
+         {
+          "name": "Dead Embryonic Cells",
+          "info": "Second part only"
+         },
+         {
+          "name": "Troops of Doom"
+         },
+         {
+          "name": "Propaganda"
+         },
+         {
+          "name": "We Who Are Not as Others"
+         },
+         {
+          "name": "Common Bonds"
+         },
+         {
+          "name": "Cut-Throat"
+         },
+         {
+          "name": "Dusted"
+         },
+         {
+          "name": "Refuse/Resist"
+         },
+         {
+          "name": "Territory"
+         },
+         {
+          "name": "Inner Self / Beneath the Remains"
+         },
+         {
+          "name": "Hatred Aside"
+         },
+         {
+          "name": "Kaiowas"
+         },
+         {
+          "name": "Roots Bloody Roots"
+         }
+        ]
+       }
+      ]
+     },
+     "url": "https://www.setlist.fm/setlist/sepultura/1999/sala-zeleste-barcelona-spain-3d9b9fb.html"
+    },
+    {
+     "id": "3c3d99b",
+     "versionId": "33a89c91",
+     "eventDate": "05-11-1998",
+     "lastUpdated": "2016-09-19T12:59:16.000+0000",
+     "artist": {
+      "mbid": "1d93c839-22e7-4f76-ad84-d27039efc048",
+      "name": "Sepultura",
+      "sortName": "Sepultura",
+      "disambiguation": "",
+      "url": "https://www.setlist.fm/setlists/sepultura-bd699d6.html"
+     },
+     "venue": {
+      "id": "4bd6c356",
+      "name": "Pavelló de la Vall d’Hebron",
+      "city": {
+       "id": "3128760",
+       "name": "Barcelona",
+       "state": "Catalonia",
+       "stateCode": "56",
+       "coords": {
+        "lat": 41.3887868890716,
+        "long": 2.15898513793945
+       },
+       "country": {
+        "code": "ES",
+        "name": "Spain"
+       }
+      },
+      "url": "https://www.setlist.fm/venue/pavello-de-la-vall-dhebron-barcelona-spain-4bd6c356.html"
+     },
+     "tour": {
+      "name": "Fight Against"
+     },
+     "sets": {
+      "set": []
+     },
+     "url": "https://www.setlist.fm/setlist/sepultura/1998/pavello-de-la-vall-dhebron-barcelona-spain-3c3d99b.html"
+    },
+    {
+     "id": "2bc2e80e",
+     "versionId": "g1bf491e4",
+     "eventDate": "20-11-1993",
+     "lastUpdated": "2022-06-17T23:38:09.957+0000",
+     "artist": {
+      "mbid": "1d93c839-22e7-4f76-ad84-d27039efc048",
+      "name": "Sepultura",
+      "sortName": "Sepultura",
+      "disambiguation": "",
+      "url": "https://www.setlist.fm/setlists/sepultura-bd699d6.html"
+     },
+     "venue": {
+      "id": "33d01491",
+      "name": "Sala Zeleste",
+      "city": {
+       "id": "3128760",
+       "name": "Barcelona",
+       "state": "Catalonia",
+       "stateCode": "56",
+       "coords": {
+        "lat": 41.3887868890716,
+        "long": 2.15898513793945
+       },
+       "country": {
+        "code": "ES",
+        "name": "Spain"
+       }
+      },
+      "url": "https://www.setlist.fm/venue/sala-zeleste-barcelona-spain-33d01491.html"
+     },
+     "tour": {
+      "name": "Chaos Worldwide"
+     },
+     "sets": {
+      "set": [
+       {
+        "song": [
+         {
+          "name": "Refuse/Resist"
+         },
+         {
+          "name": "Territory"
+         },
+         {
+          "name": "Troops of Doom"
+         },
+         {
+          "name": "Slave New World"
+         },
+         {
+          "name": "Amen"
+         },
+         {
+          "name": "Inner Self"
+         },
+         {
+          "name": "Altered State"
+         },
+         {
+          "name": "We Who Are Not as Others"
+         },
+         {
+          "name": "Propaganda"
+         },
+         {
+          "name": "Nomad"
+         },
+         {
+          "name": "Beneath the Remains / Escape to the Void"
+         },
+         {
+          "name": "Anticop"
+         },
+         {
+          "name": "Murder",
+          "info": "followed by a Andreas Kisser's guitar solo featuring \"Kaiowas\" main riff"
+         },
+         {
+          "name": "Clenched Fist"
+         },
+         {
+          "name": "Biotech Is Godzilla"
+         }
+        ]
+       },
+       {
+        "encore": 1,
+        "song": [
+         {
+          "name": "Dead Embryonic Cells"
+         },
+         {
+          "name": "Crucificados pelo sistema",
+          "cover": {
+           "mbid": "0a61f71a-92e8-4d3e-adc0-e44469aba069",
+           "name": "Ratos de Porão",
+           "sortName": "Ratos de Porão",
+           "disambiguation": "Brazilian punk",
+           "url": "https://www.setlist.fm/setlists/ratos-de-porao-1bd76900.html"
+          }
+         },
+         {
+          "name": "Hear Nothing, See Nothing, Say Nothing",
+          "cover": {
+           "mbid": "0c9bfbdc-4e64-497d-bf80-5c891e6766a3",
+           "name": "Discharge",
+           "sortName": "Discharge",
+           "disambiguation": "UK hardcore punk/d‐beat band",
+           "url": "https://www.setlist.fm/setlists/discharge-73d68e1d.html"
+          }
+         }
+        ]
+       },
+       {
+        "encore": 2,
+        "song": [
+         {
+          "name": "Arise"
+         },
+         {
+          "name": "Polícia",
+          "cover": {
+           "mbid": "c1a669b9-30f4-4171-a2a9-a15d9461ca04",
+           "name": "Titãs",
+           "sortName": "Titãs",
+           "disambiguation": "",
+           "url": "https://www.setlist.fm/setlists/titas-63d6d233.html"
+          },
+          "info": "With a fan on stage; contains the Biohazard's \"Victory\" bridge"
+         }
+        ]
+       }
+      ]
+     },
+     "url": "https://www.setlist.fm/setlist/sepultura/1993/sala-zeleste-barcelona-spain-2bc2e80e.html"
+    },
+    {
+     "id": "bc2e95e",
+     "versionId": "g1b365568",
+     "eventDate": "25-03-1992",
+     "lastUpdated": "2026-10-28T14:22:40.627+0000",
+     "artist": {
+      "mbid": "1d93c839-22e7-4f76-ad84-d27039efc048",
+      "name": "Sepultura",
+      "sortName": "Sepultura",
+      "disambiguation": "",
+      "url": "https://www.setlist.fm/setlists/sepultura-bd699d6.html"
+     },
+     "venue": {
+      "id": "33d01491",
+      "name": "Sala Zeleste",
+      "city": {
+       "id": "3128760",
+       "name": "Barcelona",
+       "state": "Catalonia",
+       "stateCode": "56",
+       "coords": {
+        "lat": 41.3887868890716,
+        "long": 2.15898513793945
+       },
+       "country": {
+        "code": "ES",
+        "name": "Spain"
+       }
+      },
+      "url": "https://www.setlist.fm/venue/sala-zeleste-barcelona-spain-33d01491.html"
+     },
+     "tour": {
+      "name": "Third World Posse"
+     },
+     "sets": {
+      "set": []
+     },
+     "url": "https://www.setlist.fm/setlist/sepultura/1992/sala-zeleste-barcelona-spain-bc2e95e.html"
+    },
+    {
+     "id": "7bd446f0",
+     "versionId": "gbf4918a",
+     "eventDate": "31-05-1991",
+     "lastUpdated": "2022-06-17T23:38:10.589+0000",
+     "artist": {
+      "mbid": "1d93c839-22e7-4f76-ad84-d27039efc048",
+      "name": "Sepultura",
+      "sortName": "Sepultura",
+      "disambiguation": "",
+      "url": "https://www.setlist.fm/setlists/sepultura-bd699d6.html"
+     },
+     "venue": {
+      "id": "33d01491",
+      "name": "Sala Zeleste",
+      "city": {
+       "id": "3128760",
+       "name": "Barcelona",
+       "state": "Catalonia",
+       "stateCode": "56",
+       "coords": {
+        "lat": 41.3887868890716,
+        "long": 2.15898513793945
+       },
+       "country": {
+        "code": "ES",
+        "name": "Spain"
+       }
+      },
+      "url": "https://www.setlist.fm/venue/sala-zeleste-barcelona-spain-33d01491.html"
+     },
+     "tour": {
+      "name": "Arise"
+     },
+     "sets": {
+      "set": [
+       {
+        "song": [
+         {
+          "name": "Altered State",
+          "tape": true,
+          "info": "Intro"
+         },
+         {
+          "name": "Intro"
+         },
+         {
+          "name": "Arise"
+         },
+         {
+          "name": "Desperate Cry"
+         },
+         {
+          "name": "Dead Embryonic Cells"
+         },
+         {
+          "name": "Mass Hypnosis"
+         },
+         {
+          "name": "Altered State"
+         },
+         {
+          "name": "Inner Self"
+         },
+         {
+          "name": "Escape to the Void"
+         },
+         {
+          "name": "Troops of Doom"
+         },
+         {
+          "name": "Beneath the Remains"
+         },
+         {
+          "name": "Orgasmatron",
+          "cover": {
+           "mbid": "57961a97-3796-4bf7-9f02-a985a8979ae9",
+           "name": "Motörhead",
+           "sortName": "Motörhead",
+           "disambiguation": "",
+           "url": "https://www.setlist.fm/setlists/motorhead-33d68059.html"
+          }
+         }
+        ]
+       }
+      ]
+     },
+     "info": "Show recorded for the \"Under Siege (Live in Barcelona)\" live video",
+     "url": "https://www.setlist.fm/setlist/sepultura/1991/sala-zeleste-barcelona-spain-7bd446f0.html"
+    },
+    {
+     "id": "1bc285c4",
+     "versionId": "g13f4918d",
+     "eventDate": "30-05-1991",
+     "lastUpdated": "2022-06-17T23:38:10.597+0000",
+     "artist": {
+      "mbid": "1d93c839-22e7-4f76-ad84-d27039efc048",
+      "name": "Sepultura",
+      "sortName": "Sepultura",
+      "disambiguation": "",
+      "url": "https://www.setlist.fm/setlists/sepultura-bd699d6.html"
+     },
+     "venue": {
+      "id": "33d01491",
+      "name": "Sala Zeleste",
+      "city": {
+       "id": "3128760",
+       "name": "Barcelona",
+       "state": "Catalonia",
+       "stateCode": "56",
+       "coords": {
+        "lat": 41.3887868890716,
+        "long": 2.15898513793945
+       },
+       "country": {
+        "code": "ES",
+        "name": "Spain"
+       }
+      },
+      "url": "https://www.setlist.fm/venue/sala-zeleste-barcelona-spain-33d01491.html"
+     },
+     "tour": {
+      "name": "Arise"
+     },
+     "sets": {
+      "set": []
+     },
+     "url": "https://www.setlist.fm/setlist/sepultura/1991/sala-zeleste-barcelona-spain-1bc285c4.html"
+    }
+   ]
+  }
+ },
+ "https://api.setlist.fm/rest/1.0/setlist/53be6b71": {
+  "status": 200,
+  "body": {
+   "id": "53be6b71",
+   "versionId": "g4be747da",
+   "eventDate": "12-11-2022",
+   "lastUpdated": "2022-11-13T00:33:11.780+0000",
+   "artist": {
+    "mbid": "1d93c839-22e7-4f76-ad84-d27039efc048",
+    "name": "Sepultura",
+    "sortName": "Sepultura",
+    "disambiguation": "",
+    "url": "https://www.setlist.fm/setlists/sepultura-bd699d6.html"
+   },
+   "venue": {
+    "id": "2bd61c56",
+    "name": "Sala 2",
+    "city": {
+     "id": "3128760",
+     "name": "Barcelona",
+     "state": "Catalonia",
+     "stateCode": "56",
+     "coords": {
+      "lat": 41.3887868890716,
+      "long": 2.15898513793945
+     },
+     "country": {
+      "code": "ES",
+      "name": "Spain"
+     }
+    },
+    "url": "https://www.setlist.fm/venue/sala-2-barcelona-spain-2bd61c56.html"
+   },
+   "tour": {
+    "name": "Quadra"
+   },
+   "sets": {
+    "set": [
+     {
+      "song": [
+       {
+        "name": "War Pigs",
+        "tape": true,
+        "cover": {
+         "mbid": "5182c1d9-c7d2-4dad-afa0-ccfeada921a8",
+         "name": "Black Sabbath",
+         "sortName": "Black Sabbath",
+         "disambiguation": "English heavy metal band",
+         "url": "https://www.setlist.fm/setlists/black-sabbath-33d6806d.html"
+        }
+       },
+       {
+        "name": "Polícia",
+        "tape": true,
+        "cover": {
+         "mbid": "c1a669b9-30f4-4171-a2a9-a15d9461ca04",
+         "name": "Titãs",
+         "sortName": "Titãs",
+         "disambiguation": "",
+         "url": "https://www.setlist.fm/setlists/titas-63d6d233.html"
+        }
+       },
+       {
+        "name": "Isolation"
+       },
+       {
+        "name": "Territory"
+       },
+       {
+        "name": "Means to an End"
+       },
+       {
+        "name": "Capital Enslavement"
+       },
+       {
+        "name": "Kairos"
+       },
+       {
+        "name": "Propaganda"
+       },
+       {
+        "name": "Guardians of Earth"
+       },
+       {
+        "name": "Last Time"
+       },
+       {
+        "name": "Cut-Throat"
+       },
+       {
+        "name": "Dead Embryonic Cells"
+       },
+       {
+        "name": "Machine Messiah"
+       },
+       {
+        "name": "Infected Voice"
+       },
+       {
+        "name": "Agony of Defeat",
+        "info": "In the middle of the song the show stopped due to someone spilling water/beer on the soundboard."
+       }
+      ]
+     },
+     {
+      "encore": 1,
+      "song": [
+       {
+        "name": "Refuse/Resist",
+        "info": "After 15m and a soundcheck the show was resumed"
+       },
+       {
+        "name": "Arise"
+       },
+       {
+        "name": "Ratamahatta"
+       },
+       {
+        "name": "Roots Bloody Roots"
+       }
+      ]
+     }
+    ]
+   },
+   "url": "https://www.setlist.fm/setlist/sepultura/2022/sala-2-barcelona-spain-53be6b71.html"
+  }
+ }
+}

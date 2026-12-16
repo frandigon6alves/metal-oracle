@@ -1,0 +1,161 @@
+{
+ "https://musicbrainz.org/ws/2/artist?query=artist%3A%22Sepultura%22&fmt=json&limit=15&offset=0": {
+  "status": 200,
+  "body": {
+   "created": "2026-12-16T12:57:38.045Z",
+   "count": 2,
+   "offset": 0,
+   "artists": [
+    {
+     "id": "1d93c839-22e7-4f76-ad84-d27039efc048",
+     "type": "Group",
+     "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+     "score": 100,
+     "name": "Sepultura",
+     "sort-name": "Sepultura",
+     "country": "BR",
+     "area": {
+      "id": "f45b47f8-5796-386e-b172-6c31b009a5d8",
+      "type": "Country",
+      "type-id": "06dd0ae4-8c74-30bb-b43d-95dcedf961de",
+      "name": "Brazil",
+      "sort-name": "Brazil",
+      "life-span": {
+       "ended": null
+      }
+     },
+     "begin-area": {
+      "id": "208e783b-661d-4164-935a-90f9e7937195",
+      "type": "City",
+      "type-id": "6fd8f29a-3d0a-32fc-980d-ea697b69da78",
+      "name": "Belo Horizonte",
+      "sort-name": "Belo Horizonte",
+      "life-span": {
+       "ended": null
+      }
+     },
+     "isnis": [
+      "0000000115439903"
+     ],
+     "life-span": {
+      "begin": "1984",
+      "end": "2026-11-07",
+      "ended": true
+     },
+     "aliases": [
+      {
+       "sort-name": "Sepeltura",
+       "name": "Sepeltura",
+       "locale": null,
+       "type": null,
+       "primary": null,
+       "begin-date": null,
+       "end-date": null
+      }
+     ],
+     "tags": [
+      {
+       "count": 6,
+       "name": "heavy metal"
+      },
+      {
+       "count": 11,
+       "name": "thrash metal"
+      },
+      {
+       "count": 4,
+       "name": "metal"
+      },
+      {
+       "count": 6,
+       "name": "death metal"
+      },
+      {
+       "count": 0,
+       "name": "brazilian"
+      },
+      {
+       "count": 0,
+       "name": "brasil"
+      },
+      {
+       "count": 2,
+       "name": "alternative metal"
+      },
+      {
+       "count": 7,
+       "name": "groove metal"
+      },
+      {
+       "count": 1,
+       "name": "rock music"
+      },
+      {
+       "count": 1,
+       "name": "brazil"
+      },
+      {
+       "count": 0,
+       "name": "south american"
+      },
+      {
+       "count": 1,
+       "name": "brazilian metal"
+      },
+      {
+       "count": 0,
+       "name": "rock and indie"
+      }
+     ]
+    },
+    {
+     "id": "dc7493fa-dc6b-4f7b-b74a-30484b8712ab",
+     "type": "Group",
+     "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+     "score": 57,
+     "name": "Roots – Sepultura Tributo",
+     "sort-name": "Roots – Sepultura Tributo",
+     "country": "BR",
+     "area": {
+      "id": "f45b47f8-5796-386e-b172-6c31b009a5d8",
+      "type": "Country",
+      "type-id": "06dd0ae4-8c74-30bb-b43d-95dcedf961de",
+      "name": "Brazil",
+      "sort-name": "Brazil",
+      "life-span": {
+       "ended": null
+      }
+     },
+     "begin-area": {
+      "id": "f45b47f8-5796-386e-b172-6c31b009a5d8",
+      "type": "Country",
+      "type-id": "06dd0ae4-8c74-30bb-b43d-95dcedf961de",
+      "name": "Brazil",
+      "sort-name": "Brazil",
+      "life-span": {
+       "ended": null
+      }
+     },
+     "life-span": {
+      "begin": "2023-12-01",
+      "ended": null
+     },
+     "tags": [
+      {
+       "count": 1,
+       "name": "thrash metal"
+      },
+      {
+       "count": 1,
+       "name": "tribute"
+      },
+      {
+       "count": 1,
+       "name": "sepulturatribute"
+      }
+     ]
+    }
+   ]
+  }
+ }
+}

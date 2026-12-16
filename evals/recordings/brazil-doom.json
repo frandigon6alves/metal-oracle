@@ -1,0 +1,740 @@
+{
+ "https://musicbrainz.org/ws/2/artist?query=tag%3A%22doom+metal%22+AND+country%3ABR+AND+begin%3A%5B2015+TO+*%5D&fmt=json&limit=15&offset=0": {
+  "status": 200,
+  "body": {
+   "created": "2026-12-16T12:55:03.756Z",
+   "count": 13,
+   "offset": 0,
+   "artists": [
+    {
+     "id": "feea4abd-c825-4276-9131-354ac3873470",
+     "type": "Group",
+     "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+     "score": 100,
+     "name": "Fossilization",
+     "sort-name": "Fossilization",
+     "country": "BR",
+     "area": {
+      "id": "f45b47f8-5796-386e-b172-6c31b009a5d8",
+      "type": "Country",
+      "type-id": "06dd0ae4-8c74-30bb-b43d-95dcedf961de",
+      "name": "Brazil",
+      "sort-name": "Brazil",
+      "life-span": {
+       "ended": null
+      }
+     },
+     "begin-area": {
+      "id": "33e0f86c-d709-448d-a484-d55778913af1",
+      "type": "City",
+      "type-id": "6fd8f29a-3d0a-32fc-980d-ea697b69da78",
+      "name": "São Paulo",
+      "sort-name": "São Paulo",
+      "life-span": {
+       "ended": null
+      }
+     },
+     "disambiguation": "Brazilian Death/Doom Metal",
+     "life-span": {
+      "begin": "2020",
+      "ended": null
+     },
+     "tags": [
+      {
+       "count": 0,
+       "name": "metal"
+      },
+      {
+       "count": 3,
+       "name": "death metal"
+      },
+      {
+       "count": 0,
+       "name": "doom metal"
+      },
+      {
+       "count": 4,
+       "name": "death-doom metal"
+      },
+      {
+       "count": 2,
+       "name": "death doom metal"
+      }
+     ]
+    },
+    {
+     "id": "f06b452b-297b-4a3d-a442-d702e67711ad",
+     "type": "Group",
+     "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+     "score": 93,
+     "name": "Crimson Tower",
+     "sort-name": "Crimson Tower",
+     "country": "BR",
+     "area": {
+      "id": "f45b47f8-5796-386e-b172-6c31b009a5d8",
+      "type": "Country",
+      "type-id": "06dd0ae4-8c74-30bb-b43d-95dcedf961de",
+      "name": "Brazil",
+      "sort-name": "Brazil",
+      "life-span": {
+       "ended": null
+      }
+     },
+     "begin-area": {
+      "id": "a297948b-ad11-4360-bf99-242fc1fe9f4e",
+      "type": "City",
+      "type-id": "6fd8f29a-3d0a-32fc-980d-ea697b69da78",
+      "name": "São José dos Campos",
+      "sort-name": "São José dos Campos",
+      "life-span": {
+       "ended": null
+      }
+     },
+     "disambiguation": "Brazilian epic doom/heavy metal",
+     "life-span": {
+      "begin": "2019",
+      "ended": null
+     },
+     "aliases": [
+      {
+       "sort-name": "Eternal Abyss",
+       "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+       "name": "Eternal Abyss",
+       "locale": null,
+       "type": "Artist name",
+       "primary": null,
+       "begin-date": "2019",
+       "end-date": "2021"
+      }
+     ],
+     "tags": [
+      {
+       "count": 0,
+       "name": "metal"
+      },
+      {
+       "count": 1,
+       "name": "epic"
+      },
+      {
+       "count": 0,
+       "name": "epic heavy metal"
+      },
+      {
+       "count": 0,
+       "name": "epic doom metal"
+      },
+      {
+       "count": 2,
+       "name": "doom metal"
+      },
+      {
+       "count": 0,
+       "name": "heavy doom metal"
+      },
+      {
+       "count": 0,
+       "name": "old school doom metal"
+      },
+      {
+       "count": 1,
+       "name": "occultism"
+      },
+      {
+       "count": 0,
+       "name": "epic heavy doom metal"
+      },
+      {
+       "count": 1,
+       "name": "witchcraft"
+      },
+      {
+       "count": 2,
+       "name": "heavy metal"
+      }
+     ]
+    },
+    {
+     "id": "200f5319-7bba-45a5-bdc8-6d29e4944734",
+     "type": "Group",
+     "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+     "score": 90,
+     "name": "Weedevil",
+     "sort-name": "Weedevil",
+     "country": "BR",
+     "area": {
+      "id": "f45b47f8-5796-386e-b172-6c31b009a5d8",
+      "type": "Country",
+      "type-id": "06dd0ae4-8c74-30bb-b43d-95dcedf961de",
+      "name": "Brazil",
+      "sort-name": "Brazil",
+      "life-span": {
+       "ended": null
+      }
+     },
+     "begin-area": {
+      "id": "33e0f86c-d709-448d-a484-d55778913af1",
+      "type": "City",
+      "type-id": "6fd8f29a-3d0a-32fc-980d-ea697b69da78",
+      "name": "São Paulo",
+      "sort-name": "São Paulo",
+      "life-span": {
+       "ended": null
+      }
+     },
+     "disambiguation": "Brazilian stoner/doom metal/rock",
+     "life-span": {
+      "begin": "2019-05",
+      "ended": null
+     },
+     "tags": [
+      {
+       "count": 1,
+       "name": "stoner rock"
+      },
+      {
+       "count": 0,
+       "name": "metal"
+      },
+      {
+       "count": 2,
+       "name": "doom metal"
+      },
+      {
+       "count": 1,
+       "name": "heavy metal"
+      }
+     ]
+    },
+    {
+     "id": "51d3ee10-cd15-47ea-a623-4ab8dca7a167",
+     "type": "Group",
+     "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+     "score": 89,
+     "name": "Bleak Transcendence",
+     "sort-name": "Transcendence, Bleak",
+     "country": "BR",
+     "area": {
+      "id": "f45b47f8-5796-386e-b172-6c31b009a5d8",
+      "type": "Country",
+      "type-id": "06dd0ae4-8c74-30bb-b43d-95dcedf961de",
+      "name": "Brazil",
+      "sort-name": "Brazil",
+      "life-span": {
+       "ended": null
+      }
+     },
+     "begin-area": {
+      "id": "65b55c0f-a4fb-42e4-9b9d-1a63d6502166",
+      "type": "City",
+      "type-id": "6fd8f29a-3d0a-32fc-980d-ea697b69da78",
+      "name": "Curitiba",
+      "sort-name": "Curitiba",
+      "life-span": {
+       "ended": null
+      }
+     },
+     "life-span": {
+      "begin": "2023",
+      "ended": null
+     },
+     "tags": [
+      {
+       "count": 1,
+       "name": "death metal"
+      },
+      {
+       "count": 1,
+       "name": "funeral doom metal"
+      }
+     ]
+    },
+    {
+     "id": "7a36ac51-e1f2-448e-85d0-12ceeb336508",
+     "type": "Group",
+     "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+     "score": 88,
+     "name": "Melissa",
+     "sort-name": "Melissa",
+     "country": "BR",
+     "area": {
+      "id": "f45b47f8-5796-386e-b172-6c31b009a5d8",
+      "type": "Country",
+      "type-id": "06dd0ae4-8c74-30bb-b43d-95dcedf961de",
+      "name": "Brazil",
+      "sort-name": "Brazil",
+      "life-span": {
+       "ended": null
+      }
+     },
+     "disambiguation": "Brazillian doom metal",
+     "life-span": {
+      "begin": "2021-01",
+      "ended": null
+     },
+     "tags": [
+      {
+       "count": 1,
+       "name": "psychedelic"
+      },
+      {
+       "count": 1,
+       "name": "metal"
+      },
+      {
+       "count": 1,
+       "name": "doom metal"
+      },
+      {
+       "count": 1,
+       "name": "heavy metal"
+      }
+     ]
+    },
+    {
+     "id": "59e78d36-816a-445e-bd25-4cbe13a90c12",
+     "type": "Group",
+     "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+     "score": 88,
+     "name": "Abismia",
+     "sort-name": "Abismia",
+     "country": "BR",
+     "area": {
+      "id": "f45b47f8-5796-386e-b172-6c31b009a5d8",
+      "type": "Country",
+      "type-id": "06dd0ae4-8c74-30bb-b43d-95dcedf961de",
+      "name": "Brazil",
+      "sort-name": "Brazil",
+      "life-span": {
+       "ended": null
+      }
+     },
+     "begin-area": {
+      "id": "85e6632e-0dd9-45c8-ae85-8a7ec6310e4a",
+      "type": "City",
+      "type-id": "6fd8f29a-3d0a-32fc-980d-ea697b69da78",
+      "name": "Recife",
+      "sort-name": "Recife",
+      "life-span": {
+       "ended": null
+      }
+     },
+     "life-span": {
+      "begin": "2019",
+      "ended": null
+     },
+     "tags": [
+      {
+       "count": 1,
+       "name": "doom metal"
+      },
+      {
+       "count": 1,
+       "name": "stoner metal"
+      },
+      {
+       "count": 1,
+       "name": "sludge metal"
+      },
+      {
+       "count": 1,
+       "name": "death-doom metal"
+      },
+      {
+       "count": 1,
+       "name": "atmospheric sludge metal"
+      },
+      {
+       "count": 1,
+       "name": "black 'n' roll"
+      },
+      {
+       "count": 1,
+       "name": "blackened sludge/doom metal"
+      }
+     ]
+    },
+    {
+     "id": "2d416d35-11dc-4e21-a6ec-e049d69a3b3d",
+     "type": "Group",
+     "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+     "score": 87,
+     "name": "Lacrima Mortis",
+     "sort-name": "Lacrima Mortis",
+     "country": "BR",
+     "area": {
+      "id": "f45b47f8-5796-386e-b172-6c31b009a5d8",
+      "type": "Country",
+      "type-id": "06dd0ae4-8c74-30bb-b43d-95dcedf961de",
+      "name": "Brazil",
+      "sort-name": "Brazil",
+      "life-span": {
+       "ended": null
+      }
+     },
+     "begin-area": {
+      "id": "9f816185-e0b6-49ac-98db-65b209c8737b",
+      "type": "City",
+      "type-id": "6fd8f29a-3d0a-32fc-980d-ea697b69da78",
+      "name": "Blumenau",
+      "sort-name": "Blumenau",
+      "life-span": {
+       "ended": null
+      }
+     },
+     "disambiguation": "Brazilian Doom/Death Metal",
+     "life-span": {
+      "begin": "2016",
+      "ended": null
+     },
+     "tags": [
+      {
+       "count": 1,
+       "name": "doom metal"
+      },
+      {
+       "count": 1,
+       "name": "doom/death metal"
+      },
+      {
+       "count": 1,
+       "name": "death metal"
+      }
+     ]
+    },
+    {
+     "id": "490d6709-bd6e-4839-81f4-12c4abaf53ae",
+     "type": "Group",
+     "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+     "score": 87,
+     "name": "Segregatorum",
+     "sort-name": "Segregatorum",
+     "country": "BR",
+     "area": {
+      "id": "f45b47f8-5796-386e-b172-6c31b009a5d8",
+      "type": "Country",
+      "type-id": "06dd0ae4-8c74-30bb-b43d-95dcedf961de",
+      "name": "Brazil",
+      "sort-name": "Brazil",
+      "life-span": {
+       "ended": null
+      }
+     },
+     "begin-area": {
+      "id": "090f1b02-a616-4c9a-846a-e451e90ffed8",
+      "type": "Subdivision",
+      "type-id": "fd3d44c5-80a1-3842-9745-2c4972d35afa",
+      "name": "Rio Grande do Sul",
+      "sort-name": "Rio Grande do Sul",
+      "life-span": {
+       "ended": null
+      }
+     },
+     "disambiguation": "Brazilian death/groove metal band",
+     "life-span": {
+      "begin": "2016",
+      "ended": null
+     },
+     "tags": [
+      {
+       "count": 1,
+       "name": "metal"
+      },
+      {
+       "count": 1,
+       "name": "death metal"
+      },
+      {
+       "count": 1,
+       "name": "doom metal"
+      },
+      {
+       "count": 1,
+       "name": "groove metal"
+      }
+     ]
+    },
+    {
+     "id": "215a3970-7ac8-454a-a4f5-4d315fa55f3f",
+     "type": "Group",
+     "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+     "score": 86,
+     "name": "Black Witch",
+     "sort-name": "Black Witch",
+     "country": "BR",
+     "area": {
+      "id": "f45b47f8-5796-386e-b172-6c31b009a5d8",
+      "type": "Country",
+      "type-id": "06dd0ae4-8c74-30bb-b43d-95dcedf961de",
+      "name": "Brazil",
+      "sort-name": "Brazil",
+      "life-span": {
+       "ended": null
+      }
+     },
+     "disambiguation": "Brazilian dark/doom/garage rock formed in 2015",
+     "life-span": {
+      "begin": "2015-05",
+      "ended": null
+     },
+     "tags": [
+      {
+       "count": 1,
+       "name": "rock"
+      },
+      {
+       "count": 1,
+       "name": "stoner rock"
+      },
+      {
+       "count": 1,
+       "name": "doom metal"
+      },
+      {
+       "count": 1,
+       "name": "garage rock"
+      },
+      {
+       "count": 1,
+       "name": "doom rock"
+      },
+      {
+       "count": 1,
+       "name": "bong rock"
+      }
+     ]
+    },
+    {
+     "id": "59126754-abf2-4ead-8239-4679dfebdbd9",
+     "type": "Group",
+     "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+     "score": 86,
+     "name": "Chant of the Goddess",
+     "sort-name": "Chant of the Goddess",
+     "country": "BR",
+     "area": {
+      "id": "f45b47f8-5796-386e-b172-6c31b009a5d8",
+      "type": "Country",
+      "type-id": "06dd0ae4-8c74-30bb-b43d-95dcedf961de",
+      "name": "Brazil",
+      "sort-name": "Brazil",
+      "life-span": {
+       "ended": null
+      }
+     },
+     "begin-area": {
+      "id": "a4dce4c1-18d5-47b0-848d-6e06543a44e4",
+      "type": "City",
+      "type-id": "6fd8f29a-3d0a-32fc-980d-ea697b69da78",
+      "name": "Guararema",
+      "sort-name": "Guararema",
+      "life-span": {
+       "ended": null
+      }
+     },
+     "life-span": {
+      "begin": "2016",
+      "ended": null
+     },
+     "tags": [
+      {
+       "count": 1,
+       "name": "sludge metal"
+      },
+      {
+       "count": 1,
+       "name": "stoner metal"
+      },
+      {
+       "count": 1,
+       "name": "metal"
+      },
+      {
+       "count": 1,
+       "name": "doom metal"
+      },
+      {
+       "count": 1,
+       "name": "progressive metal"
+      }
+     ]
+    },
+    {
+     "id": "a9aaf776-b66c-49f2-861c-f415bf70279c",
+     "type": "Group",
+     "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+     "score": 84,
+     "name": "Sand Totem",
+     "sort-name": "Sand Totem",
+     "country": "BR",
+     "area": {
+      "id": "f45b47f8-5796-386e-b172-6c31b009a5d8",
+      "type": "Country",
+      "type-id": "06dd0ae4-8c74-30bb-b43d-95dcedf961de",
+      "name": "Brazil",
+      "sort-name": "Brazil",
+      "life-span": {
+       "ended": null
+      }
+     },
+     "begin-area": {
+      "id": "aa5d9bf8-a642-4bc8-a9b3-578b1b45b5f8",
+      "type": "City",
+      "type-id": "6fd8f29a-3d0a-32fc-980d-ea697b69da78",
+      "name": "Porto Alegre",
+      "sort-name": "Porto Alegre",
+      "life-span": {
+       "ended": null
+      }
+     },
+     "life-span": {
+      "begin": "2015",
+      "ended": null
+     },
+     "tags": [
+      {
+       "count": 1,
+       "name": "rock"
+      },
+      {
+       "count": 1,
+       "name": "blues rock"
+      },
+      {
+       "count": 1,
+       "name": "stoner doom"
+      },
+      {
+       "count": 1,
+       "name": "stoner doom metal"
+      },
+      {
+       "count": 1,
+       "name": "stoner rock"
+      }
+     ]
+    },
+    {
+     "id": "b95128a7-25fb-4e26-bfa0-04dbf90d73d1",
+     "type": "Group",
+     "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+     "score": 84,
+     "name": "Lâmmia",
+     "sort-name": "Lâmmia",
+     "country": "BR",
+     "area": {
+      "id": "f45b47f8-5796-386e-b172-6c31b009a5d8",
+      "type": "Country",
+      "type-id": "06dd0ae4-8c74-30bb-b43d-95dcedf961de",
+      "name": "Brazil",
+      "sort-name": "Brazil",
+      "life-span": {
+       "ended": null
+      }
+     },
+     "begin-area": {
+      "id": "9443d4f5-668c-4f30-96bd-6caf831de30f",
+      "type": "City",
+      "type-id": "6fd8f29a-3d0a-32fc-980d-ea697b69da78",
+      "name": "Rio de Janeiro",
+      "sort-name": "Rio de Janeiro",
+      "life-span": {
+       "ended": null
+      }
+     },
+     "life-span": {
+      "begin": "2017",
+      "ended": null
+     },
+     "tags": [
+      {
+       "count": 1,
+       "name": "heavy rock"
+      },
+      {
+       "count": 1,
+       "name": "psychedelic"
+      },
+      {
+       "count": 1,
+       "name": "stoner rock"
+      },
+      {
+       "count": 1,
+       "name": "doom metal"
+      },
+      {
+       "count": 1,
+       "name": "heavy blues"
+      },
+      {
+       "count": 1,
+       "name": "heavy psych"
+      },
+      {
+       "count": 1,
+       "name": "rock"
+      }
+     ]
+    },
+    {
+     "id": "6715d3b3-d4d6-4576-a05f-f7596a8c86ba",
+     "type": "Group",
+     "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+     "score": 82,
+     "name": "Dom Lodo",
+     "sort-name": "Dom Lodo",
+     "country": "BR",
+     "area": {
+      "id": "f45b47f8-5796-386e-b172-6c31b009a5d8",
+      "type": "Country",
+      "type-id": "06dd0ae4-8c74-30bb-b43d-95dcedf961de",
+      "name": "Brazil",
+      "sort-name": "Brazil",
+      "life-span": {
+       "ended": null
+      }
+     },
+     "life-span": {
+      "begin": "2017-05-02",
+      "ended": null
+     },
+     "tags": [
+      {
+       "count": 1,
+       "name": "metal"
+      },
+      {
+       "count": 1,
+       "name": "desert rock"
+      },
+      {
+       "count": 1,
+       "name": "doom"
+      },
+      {
+       "count": 1,
+       "name": "doom metal"
+      },
+      {
+       "count": 1,
+       "name": "heavy metal"
+      },
+      {
+       "count": 1,
+       "name": "rock"
+      },
+      {
+       "count": 1,
+       "name": "stoner metal"
+      },
+      {
+       "count": 1,
+       "name": "stoner rock"
+      }
+     ]
+    }
+   ]
+  }
+ }
+}

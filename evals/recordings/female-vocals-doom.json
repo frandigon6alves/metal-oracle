@@ -1,0 +1,416 @@
+{
+ "https://musicbrainz.org/ws/2/artist?query=tag%3A%22doom+metal%22+AND+tag%3A%22female+vocals%22+AND+begin%3A%5B2010+TO+*%5D&fmt=json&limit=15&offset=0": {
+  "status": 200,
+  "body": {
+   "created": "2026-12-16T12:57:02.218Z",
+   "count": 4,
+   "offset": 0,
+   "artists": [
+    {
+     "id": "52a635ec-cef6-4fb5-90f9-9cb84251d959",
+     "type": "Character",
+     "type-id": "5c1375b0-f18d-3db7-a164-a49d7a63773f",
+     "score": 100,
+     "gender-id": "93452b5a-a947-30c8-934f-6a4056b151c2",
+     "name": "gothlosergf",
+     "sort-name": "gothlosergf",
+     "gender": "female",
+     "life-span": {
+      "begin": "2025-03-30",
+      "ended": null
+     },
+     "tags": [
+      {
+       "count": 1,
+       "name": "metal"
+      },
+      {
+       "count": 1,
+       "name": "black metal"
+      },
+      {
+       "count": 1,
+       "name": "doom metal"
+      },
+      {
+       "count": 1,
+       "name": "female"
+      },
+      {
+       "count": 1,
+       "name": "doom"
+      },
+      {
+       "count": 1,
+       "name": "female vocals"
+      },
+      {
+       "count": 1,
+       "name": "post-metal"
+      },
+      {
+       "count": 1,
+       "name": "atmospheric"
+      },
+      {
+       "count": 1,
+       "name": "atmospheric black metal"
+      },
+      {
+       "count": 1,
+       "name": "depressive black metal"
+      },
+      {
+       "count": 1,
+       "name": "dsbm"
+      },
+      {
+       "count": 1,
+       "name": "scream"
+      },
+      {
+       "count": 1,
+       "name": "doomgaze"
+      }
+     ]
+    },
+    {
+     "id": "a6a4a280-f344-43ef-8a04-306236e387f2",
+     "type": "Group",
+     "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+     "score": 99,
+     "name": "Kroh",
+     "sort-name": "Kroh",
+     "country": "GB",
+     "area": {
+      "id": "8a754a16-0027-3a29-b6d7-2b40ea0481ed",
+      "type": "Country",
+      "type-id": "06dd0ae4-8c74-30bb-b43d-95dcedf961de",
+      "name": "United Kingdom",
+      "sort-name": "United Kingdom",
+      "life-span": {
+       "ended": null
+      }
+     },
+     "begin-area": {
+      "id": "226c4dca-ef2a-4d4b-ba25-4118d116557a",
+      "type": "City",
+      "type-id": "6fd8f29a-3d0a-32fc-980d-ea697b69da78",
+      "name": "Birmingham",
+      "sort-name": "Birmingham",
+      "life-span": {
+       "ended": null
+      }
+     },
+     "life-span": {
+      "begin": "2011",
+      "ended": null
+     },
+     "tags": [
+      {
+       "count": 2,
+       "name": "heavy metal"
+      },
+      {
+       "count": 2,
+       "name": "metal"
+      },
+      {
+       "count": 2,
+       "name": "stoner rock"
+      },
+      {
+       "count": 3,
+       "name": "doom metal"
+      },
+      {
+       "count": 1,
+       "name": "doom"
+      },
+      {
+       "count": 1,
+       "name": "female vocals"
+      },
+      {
+       "count": 1,
+       "name": "birmingham"
+      },
+      {
+       "count": 1,
+       "name": "female fronted metal"
+      },
+      {
+       "count": 1,
+       "name": "female fronted"
+      },
+      {
+       "count": 1,
+       "name": "fuzz"
+      },
+      {
+       "count": 1,
+       "name": "occult"
+      },
+      {
+       "count": 1,
+       "name": "occultism"
+      }
+     ]
+    },
+    {
+     "id": "b13eb082-4d15-4ec0-a944-04543c678a2d",
+     "type": "Group",
+     "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+     "score": 93,
+     "name": "The Otolith",
+     "sort-name": "Otolith, The",
+     "area": {
+      "id": "e5936529-76b1-449e-a2e9-6ed98fe8d0d9",
+      "type": "City",
+      "type-id": "6fd8f29a-3d0a-32fc-980d-ea697b69da78",
+      "name": "Salt Lake City",
+      "sort-name": "Salt Lake City",
+      "life-span": {
+       "ended": null
+      }
+     },
+     "begin-area": {
+      "id": "e5936529-76b1-449e-a2e9-6ed98fe8d0d9",
+      "type": "City",
+      "type-id": "6fd8f29a-3d0a-32fc-980d-ea697b69da78",
+      "name": "Salt Lake City",
+      "sort-name": "Salt Lake City",
+      "life-span": {
+       "ended": null
+      }
+     },
+     "disambiguation": "atmospheric doom/stoner metal band from Salt Lake City, Utah",
+     "life-span": {
+      "begin": "2019",
+      "ended": null
+     },
+     "tags": [
+      {
+       "count": 0,
+       "name": "stoner metal"
+      },
+      {
+       "count": 1,
+       "name": "ethereal"
+      },
+      {
+       "count": 1,
+       "name": "melancholic"
+      },
+      {
+       "count": 1,
+       "name": "cold"
+      },
+      {
+       "count": 1,
+       "name": "atmospheric"
+      },
+      {
+       "count": 1,
+       "name": "doom metal"
+      },
+      {
+       "count": 1,
+       "name": "post-metal"
+      },
+      {
+       "count": 1,
+       "name": "sludge metal"
+      },
+      {
+       "count": 1,
+       "name": "american"
+      },
+      {
+       "count": 1,
+       "name": "english"
+      },
+      {
+       "count": 1,
+       "name": "female vocals"
+      },
+      {
+       "count": 1,
+       "name": "dark"
+      },
+      {
+       "count": 1,
+       "name": "lethargic"
+      },
+      {
+       "count": 1,
+       "name": "lonely"
+      },
+      {
+       "count": 1,
+       "name": "gothic doom metal"
+      },
+      {
+       "count": 1,
+       "name": "utah"
+      },
+      {
+       "count": 1,
+       "name": "usa"
+      },
+      {
+       "count": 1,
+       "name": "united states"
+      },
+      {
+       "count": 1,
+       "name": "somber"
+      },
+      {
+       "count": 1,
+       "name": "repetitive"
+      },
+      {
+       "count": 1,
+       "name": "dissonant"
+      },
+      {
+       "count": 1,
+       "name": "gloomy"
+      },
+      {
+       "count": 1,
+       "name": "heavy"
+      },
+      {
+       "count": 1,
+       "name": "funereal"
+      },
+      {
+       "count": 1,
+       "name": "symphonic metal"
+      },
+      {
+       "count": 1,
+       "name": "atmospheric doom metal"
+      }
+     ]
+    },
+    {
+     "id": "346bfc16-5e2c-4fca-ab55-8b6b549de6e2",
+     "type": "Group",
+     "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+     "score": 92,
+     "name": "Sidus Atrum",
+     "sort-name": "Sidus Atrum",
+     "area": {
+      "id": "51c526a4-ed34-4eaf-94cf-0b96cd019d47",
+      "type": "City",
+      "type-id": "6fd8f29a-3d0a-32fc-980d-ea697b69da78",
+      "name": "Kyïv",
+      "sort-name": "Kyïv",
+      "life-span": {
+       "ended": null
+      }
+     },
+     "begin-area": {
+      "id": "51c526a4-ed34-4eaf-94cf-0b96cd019d47",
+      "type": "City",
+      "type-id": "6fd8f29a-3d0a-32fc-980d-ea697b69da78",
+      "name": "Kyïv",
+      "sort-name": "Kyïv",
+      "life-span": {
+       "ended": null
+      }
+     },
+     "life-span": {
+      "begin": "2019",
+      "ended": null
+     },
+     "tags": [
+      {
+       "count": 1,
+       "name": "doom metal"
+      },
+      {
+       "count": 1,
+       "name": "melodic black metal"
+      },
+      {
+       "count": 0,
+       "name": "melodic"
+      },
+      {
+       "count": 0,
+       "name": "female vocals"
+      },
+      {
+       "count": 0,
+       "name": "english"
+      },
+      {
+       "count": 2,
+       "name": "blackened death metal"
+      },
+      {
+       "count": 1,
+       "name": "post-metal"
+      },
+      {
+       "count": 0,
+       "name": "ukrainian"
+      },
+      {
+       "count": 0,
+       "name": "melancholic"
+      },
+      {
+       "count": 1,
+       "name": "death-doom metal"
+      },
+      {
+       "count": 0,
+       "name": "atmospheric"
+      },
+      {
+       "count": 1,
+       "name": "ukraine"
+      },
+      {
+       "count": 0,
+       "name": "post-black metal"
+      },
+      {
+       "count": 1,
+       "name": "melodic death doom"
+      },
+      {
+       "count": 0,
+       "name": "somber"
+      },
+      {
+       "count": 1,
+       "name": "post black metal"
+      },
+      {
+       "count": 0,
+       "name": "funereal"
+      },
+      {
+       "count": -1,
+       "name": "blackened death doom"
+      },
+      {
+       "count": 1,
+       "name": "melodic death doom metal"
+      },
+      {
+       "count": 0,
+       "name": "harsh vocals"
+      }
+     ]
+    }
+   ]
+  }
+ }
+}

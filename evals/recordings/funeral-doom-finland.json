@@ -1,0 +1,664 @@
+{
+ "https://musicbrainz.org/ws/2/artist?query=tag%3A%22funeral+doom%22+AND+country%3AFI&fmt=json&limit=15&offset=0": {
+  "status": 200,
+  "body": {
+   "created": "2026-12-16T12:58:00.631Z",
+   "count": 26,
+   "offset": 0,
+   "artists": [
+    {
+     "id": "0939aebf-fd21-4b41-a6b1-2febf1ea961a",
+     "type": "Group",
+     "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+     "score": 100,
+     "name": "My Shameful",
+     "sort-name": "My Shameful",
+     "country": "FI",
+     "area": {
+      "id": "6a264f94-6ff1-30b1-9a81-41f7bfabd616",
+      "type": "Country",
+      "type-id": "06dd0ae4-8c74-30bb-b43d-95dcedf961de",
+      "name": "Finland",
+      "sort-name": "Finland",
+      "life-span": {
+       "ended": null
+      }
+     },
+     "life-span": {
+      "begin": "1999",
+      "ended": null
+     },
+     "tags": [
+      {
+       "count": 1,
+       "name": "funeral doom metal"
+      }
+     ]
+    },
+    {
+     "id": "17a8a154-ae08-4c5f-928e-827aa8766bc6",
+     "type": "Group",
+     "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+     "score": 97,
+     "name": "Colosseum",
+     "sort-name": "Colosseum",
+     "country": "FI",
+     "area": {
+      "id": "6a264f94-6ff1-30b1-9a81-41f7bfabd616",
+      "type": "Country",
+      "type-id": "06dd0ae4-8c74-30bb-b43d-95dcedf961de",
+      "name": "Finland",
+      "sort-name": "Finland",
+      "life-span": {
+       "ended": null
+      }
+     },
+     "begin-area": {
+      "id": "ceb119fb-5d11-4c9c-b605-20ebcdddc512",
+      "type": "City",
+      "type-id": "6fd8f29a-3d0a-32fc-980d-ea697b69da78",
+      "name": "Riihimäki",
+      "sort-name": "Riihimäki",
+      "life-span": {
+       "ended": null
+      }
+     },
+     "end-area": {
+      "id": "ceb119fb-5d11-4c9c-b605-20ebcdddc512",
+      "type": "City",
+      "type-id": "6fd8f29a-3d0a-32fc-980d-ea697b69da78",
+      "name": "Riihimäki",
+      "sort-name": "Riihimäki",
+      "life-span": {
+       "ended": null
+      }
+     },
+     "disambiguation": "Finnish funeral doom band",
+     "isnis": [
+      "0000000470091972"
+     ],
+     "life-span": {
+      "begin": "2006",
+      "end": "2010",
+      "ended": true
+     },
+     "tags": [
+      {
+       "count": 3,
+       "name": "funeral doom metal"
+      }
+     ]
+    },
+    {
+     "id": "3cc29ebe-6bc4-44bd-9bab-9b914e6bc50e",
+     "type": "Group",
+     "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+     "score": 95,
+     "name": "Aamunkajo",
+     "sort-name": "Aamunkajo",
+     "country": "FI",
+     "area": {
+      "id": "6a264f94-6ff1-30b1-9a81-41f7bfabd616",
+      "type": "Country",
+      "type-id": "06dd0ae4-8c74-30bb-b43d-95dcedf961de",
+      "name": "Finland",
+      "sort-name": "Finland",
+      "life-span": {
+       "ended": null
+      }
+     },
+     "life-span": {
+      "begin": "2006",
+      "ended": null
+     },
+     "tags": [
+      {
+       "count": 1,
+       "name": "funeral doom metal"
+      }
+     ]
+    },
+    {
+     "id": "20d47cfb-cd42-41e8-b7e0-e7fdd3cf2fe4",
+     "type": "Group",
+     "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+     "score": 95,
+     "name": "Skepticism",
+     "sort-name": "Skepticism",
+     "country": "FI",
+     "area": {
+      "id": "6a264f94-6ff1-30b1-9a81-41f7bfabd616",
+      "type": "Country",
+      "type-id": "06dd0ae4-8c74-30bb-b43d-95dcedf961de",
+      "name": "Finland",
+      "sort-name": "Finland",
+      "life-span": {
+       "ended": null
+      }
+     },
+     "begin-area": {
+      "id": "ceb119fb-5d11-4c9c-b605-20ebcdddc512",
+      "type": "City",
+      "type-id": "6fd8f29a-3d0a-32fc-980d-ea697b69da78",
+      "name": "Riihimäki",
+      "sort-name": "Riihimäki",
+      "life-span": {
+       "ended": null
+      }
+     },
+     "disambiguation": "Finnish funeral doom",
+     "isnis": [
+      "0000000470851345"
+     ],
+     "life-span": {
+      "begin": "1991",
+      "ended": null
+     },
+     "tags": [
+      {
+       "count": 2,
+       "name": "metal"
+      },
+      {
+       "count": 1,
+       "name": "finnish"
+      },
+      {
+       "count": 3,
+       "name": "doom metal"
+      },
+      {
+       "count": 6,
+       "name": "funeral doom metal"
+      }
+     ]
+    },
+    {
+     "id": "4ee6ca6b-f004-4747-b0b5-b2686b784859",
+     "type": "Group",
+     "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+     "score": 94,
+     "name": "Shape of Despair",
+     "sort-name": "Shape of Despair",
+     "country": "FI",
+     "area": {
+      "id": "6a264f94-6ff1-30b1-9a81-41f7bfabd616",
+      "type": "Country",
+      "type-id": "06dd0ae4-8c74-30bb-b43d-95dcedf961de",
+      "name": "Finland",
+      "sort-name": "Finland",
+      "life-span": {
+       "ended": null
+      }
+     },
+     "begin-area": {
+      "id": "39d62198-1e76-4de4-b079-e86e3a393bbc",
+      "type": "City",
+      "type-id": "6fd8f29a-3d0a-32fc-980d-ea697b69da78",
+      "name": "Helsinki",
+      "sort-name": "Helsinki",
+      "life-span": {
+       "ended": null
+      }
+     },
+     "isnis": [
+      "0000000106400353"
+     ],
+     "life-span": {
+      "begin": "1998",
+      "ended": null
+     },
+     "aliases": [
+      {
+       "sort-name": "Raven",
+       "name": "Raven",
+       "locale": null,
+       "type": null,
+       "primary": null,
+       "begin-date": "1995",
+       "end-date": "1998"
+      },
+      {
+       "sort-name": "RAVEN",
+       "name": "RAVEN",
+       "locale": null,
+       "type": null,
+       "primary": null,
+       "begin-date": null,
+       "end-date": null
+      }
+     ],
+     "tags": [
+      {
+       "count": 2,
+       "name": "doom metal"
+      },
+      {
+       "count": 7,
+       "name": "funeral doom metal"
+      },
+      {
+       "count": 0,
+       "name": "gothic doom metal"
+      }
+     ]
+    },
+    {
+     "id": "5d487598-ef17-4def-a6f6-6476f4b9f170",
+     "type": "Group",
+     "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+     "score": 94,
+     "name": "Arche",
+     "sort-name": "Arche",
+     "country": "FI",
+     "area": {
+      "id": "6a264f94-6ff1-30b1-9a81-41f7bfabd616",
+      "type": "Country",
+      "type-id": "06dd0ae4-8c74-30bb-b43d-95dcedf961de",
+      "name": "Finland",
+      "sort-name": "Finland",
+      "life-span": {
+       "ended": null
+      }
+     },
+     "begin-area": {
+      "id": "66b5ccd3-44a5-4335-9b62-d8824ce66672",
+      "type": "City",
+      "type-id": "6fd8f29a-3d0a-32fc-980d-ea697b69da78",
+      "name": "Tampere",
+      "sort-name": "Tampere",
+      "life-span": {
+       "ended": null
+      }
+     },
+     "disambiguation": "Finnish Doom Metal",
+     "life-span": {
+      "begin": "2014",
+      "ended": null
+     },
+     "tags": [
+      {
+       "count": 1,
+       "name": "funeral doom metal"
+      }
+     ]
+    },
+    {
+     "id": "2cc19246-f41f-4a2d-8f2c-7e5dd7b46742",
+     "type": "Group",
+     "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+     "score": 93,
+     "name": "Funerium",
+     "sort-name": "Funerium",
+     "country": "FI",
+     "area": {
+      "id": "6a264f94-6ff1-30b1-9a81-41f7bfabd616",
+      "type": "Country",
+      "type-id": "06dd0ae4-8c74-30bb-b43d-95dcedf961de",
+      "name": "Finland",
+      "sort-name": "Finland",
+      "life-span": {
+       "ended": null
+      }
+     },
+     "disambiguation": "Finnish funeral doom metal band",
+     "life-span": {
+      "begin": "2005",
+      "ended": null
+     },
+     "tags": [
+      {
+       "count": 2,
+       "name": "funeral doom metal"
+      }
+     ]
+    },
+    {
+     "id": "01ed500f-014e-4051-8c80-4a3a6579b305",
+     "type": "Group",
+     "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+     "score": 93,
+     "name": "Paganus",
+     "sort-name": "Paganus",
+     "country": "FI",
+     "area": {
+      "id": "6a264f94-6ff1-30b1-9a81-41f7bfabd616",
+      "type": "Country",
+      "type-id": "06dd0ae4-8c74-30bb-b43d-95dcedf961de",
+      "name": "Finland",
+      "sort-name": "Finland",
+      "life-span": {
+       "ended": null
+      }
+     },
+     "life-span": {
+      "begin": "2000",
+      "ended": null
+     },
+     "tags": [
+      {
+       "count": 1,
+       "name": "funeral doom metal"
+      }
+     ]
+    },
+    {
+     "id": "911e2265-c9ac-42b3-9538-0d34c20c8a26",
+     "type": "Group",
+     "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+     "score": 93,
+     "name": "Bastard ov Betlehem",
+     "sort-name": "Bastard ov Betlehem",
+     "country": "FI",
+     "area": {
+      "id": "6a264f94-6ff1-30b1-9a81-41f7bfabd616",
+      "type": "Country",
+      "type-id": "06dd0ae4-8c74-30bb-b43d-95dcedf961de",
+      "name": "Finland",
+      "sort-name": "Finland",
+      "life-span": {
+       "ended": null
+      }
+     },
+     "life-span": {
+      "begin": "2005",
+      "ended": null
+     },
+     "tags": [
+      {
+       "count": 0,
+       "name": "funeral doom metal"
+      }
+     ]
+    },
+    {
+     "id": "3921d3bb-2358-4983-a104-5c41761b5913",
+     "score": 90,
+     "name": "Oblivion Gate",
+     "sort-name": "Oblivion Gate",
+     "country": "FI",
+     "area": {
+      "id": "6a264f94-6ff1-30b1-9a81-41f7bfabd616",
+      "type": "Country",
+      "type-id": "06dd0ae4-8c74-30bb-b43d-95dcedf961de",
+      "name": "Finland",
+      "sort-name": "Finland",
+      "life-span": {
+       "ended": null
+      }
+     },
+     "begin-area": {
+      "id": "66b5ccd3-44a5-4335-9b62-d8824ce66672",
+      "type": "City",
+      "type-id": "6fd8f29a-3d0a-32fc-980d-ea697b69da78",
+      "name": "Tampere",
+      "sort-name": "Tampere",
+      "life-span": {
+       "ended": null
+      }
+     },
+     "disambiguation": "Finland / Black/Funeral Doom Metal",
+     "life-span": {
+      "begin": "2019",
+      "ended": null
+     },
+     "tags": [
+      {
+       "count": 1,
+       "name": "funeral doom metal"
+      },
+      {
+       "count": 1,
+       "name": "black metal"
+      }
+     ]
+    },
+    {
+     "id": "e07bf5ea-5a91-4467-b903-473cdbf4e08c",
+     "type": "Group",
+     "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+     "score": 90,
+     "name": "MistGuide",
+     "sort-name": "MistGuide",
+     "country": "FI",
+     "area": {
+      "id": "6a264f94-6ff1-30b1-9a81-41f7bfabd616",
+      "type": "Country",
+      "type-id": "06dd0ae4-8c74-30bb-b43d-95dcedf961de",
+      "name": "Finland",
+      "sort-name": "Finland",
+      "life-span": {
+       "ended": null
+      }
+     },
+     "begin-area": {
+      "id": "56b70770-06fe-40fb-8e49-d3113ee0e4b8",
+      "type": "City",
+      "type-id": "6fd8f29a-3d0a-32fc-980d-ea697b69da78",
+      "name": "Kuopio",
+      "sort-name": "Kuopio",
+      "life-span": {
+       "ended": null
+      }
+     },
+     "disambiguation": "Finnish black metal",
+     "life-span": {
+      "begin": "2008",
+      "ended": null
+     },
+     "tags": [
+      {
+       "count": 1,
+       "name": "depression"
+      },
+      {
+       "count": 1,
+       "name": "horror"
+      },
+      {
+       "count": 1,
+       "name": "war"
+      },
+      {
+       "count": 2,
+       "name": "funeral doom metal"
+      }
+     ]
+    },
+    {
+     "id": "6716f15e-a69f-4b6b-a212-128d29df9524",
+     "type": "Group",
+     "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+     "score": 89,
+     "name": "Unburied",
+     "sort-name": "Unburied",
+     "country": "FI",
+     "area": {
+      "id": "6a264f94-6ff1-30b1-9a81-41f7bfabd616",
+      "type": "Country",
+      "type-id": "06dd0ae4-8c74-30bb-b43d-95dcedf961de",
+      "name": "Finland",
+      "sort-name": "Finland",
+      "life-span": {
+       "ended": null
+      }
+     },
+     "begin-area": {
+      "id": "2bd06d25-be32-4a92-b39f-da304f60d53f",
+      "type": "City",
+      "type-id": "6fd8f29a-3d0a-32fc-980d-ea697b69da78",
+      "name": "Lahti",
+      "sort-name": "Lahti",
+      "life-span": {
+       "ended": null
+      }
+     },
+     "disambiguation": "Finnish Funeral Doom Metal",
+     "life-span": {
+      "begin": "1991",
+      "ended": true
+     },
+     "tags": [
+      {
+       "count": 2,
+       "name": "funeral doom metal"
+      },
+      {
+       "count": 1,
+       "name": "doom metal"
+      }
+     ]
+    },
+    {
+     "id": "0619c97d-51f6-470c-bfd7-739e8ecffc95",
+     "type": "Group",
+     "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+     "score": 88,
+     "name": "Red Moon Architect",
+     "sort-name": "Red Moon Architect",
+     "country": "FI",
+     "area": {
+      "id": "6a264f94-6ff1-30b1-9a81-41f7bfabd616",
+      "type": "Country",
+      "type-id": "06dd0ae4-8c74-30bb-b43d-95dcedf961de",
+      "name": "Finland",
+      "sort-name": "Finland",
+      "life-span": {
+       "ended": null
+      }
+     },
+     "begin-area": {
+      "id": "58a22387-9476-4ede-b0e2-7b35c354a1ef",
+      "type": "City",
+      "type-id": "6fd8f29a-3d0a-32fc-980d-ea697b69da78",
+      "name": "Kouvola",
+      "sort-name": "Kouvola",
+      "life-span": {
+       "ended": null
+      }
+     },
+     "isnis": [
+      "0000000469328266"
+     ],
+     "life-span": {
+      "begin": "2011",
+      "ended": null
+     },
+     "tags": [
+      {
+       "count": 1,
+       "name": "death-doom metal"
+      },
+      {
+       "count": 1,
+       "name": "funeral doom metal"
+      },
+      {
+       "count": 3,
+       "name": "doom metal"
+      }
+     ]
+    },
+    {
+     "id": "1ad5d620-8fc3-4d74-a056-a83a93d80705",
+     "type": "Group",
+     "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+     "score": 87,
+     "name": "Burial Choir",
+     "sort-name": "Burial Choir",
+     "country": "FI",
+     "area": {
+      "id": "6a264f94-6ff1-30b1-9a81-41f7bfabd616",
+      "type": "Country",
+      "type-id": "06dd0ae4-8c74-30bb-b43d-95dcedf961de",
+      "name": "Finland",
+      "sort-name": "Finland",
+      "life-span": {
+       "ended": null
+      }
+     },
+     "begin-area": {
+      "id": "6a264f94-6ff1-30b1-9a81-41f7bfabd616",
+      "type": "Country",
+      "type-id": "06dd0ae4-8c74-30bb-b43d-95dcedf961de",
+      "name": "Finland",
+      "sort-name": "Finland",
+      "life-span": {
+       "ended": null
+      }
+     },
+     "disambiguation": "Finnish funeral doom metal duo",
+     "life-span": {
+      "ended": null
+     },
+     "tags": [
+      {
+       "count": 1,
+       "name": "doom metal"
+      },
+      {
+       "count": 1,
+       "name": "metal"
+      },
+      {
+       "count": 2,
+       "name": "funeral doom metal"
+      }
+     ]
+    },
+    {
+     "id": "20c64c7c-21f7-4f34-9344-464c4be0e2f9",
+     "type": "Group",
+     "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+     "score": 86,
+     "name": "Tyranny",
+     "sort-name": "Tyranny",
+     "country": "FI",
+     "area": {
+      "id": "6a264f94-6ff1-30b1-9a81-41f7bfabd616",
+      "type": "Country",
+      "type-id": "06dd0ae4-8c74-30bb-b43d-95dcedf961de",
+      "name": "Finland",
+      "sort-name": "Finland",
+      "life-span": {
+       "ended": null
+      }
+     },
+     "begin-area": {
+      "id": "5112c2c6-e2ec-4aa0-861d-12e1239c62cb",
+      "type": "City",
+      "type-id": "6fd8f29a-3d0a-32fc-980d-ea697b69da78",
+      "name": "Järvenpää",
+      "sort-name": "Järvenpää",
+      "life-span": {
+       "ended": null
+      }
+     },
+     "disambiguation": "Finnish funeral doom metal",
+     "life-span": {
+      "begin": "2001",
+      "ended": null
+     },
+     "tags": [
+      {
+       "count": 1,
+       "name": "revelations"
+      },
+      {
+       "count": 1,
+       "name": "extinction"
+      },
+      {
+       "count": 1,
+       "name": "h.p. lovecraft"
+      },
+      {
+       "count": 1,
+       "name": "funeral doom metal"
+      }
+     ]
+    }
+   ]
+  }
+ }
+}

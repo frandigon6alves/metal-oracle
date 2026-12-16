@@ -1,0 +1,346 @@
+{
+  "today": "2026-12-16",
+  "cases": [
+    {
+      "id": "sepultura-barcelona-songs",
+      "question": "¿Qué canciones tocó Sepultura en su último concierto en Barcelona?",
+      "model": "qwen3:8b",
+      "checks": [
+        {
+          "label": "finishes on its own",
+          "pass": true
+        },
+        {
+          "label": "calls search_setlists with {\"cityName\":\"Barcelona\"}",
+          "pass": true
+        },
+        {
+          "label": "search_setlists without year",
+          "pass": true
+        },
+        {
+          "label": "search_setlists without date",
+          "pass": true
+        },
+        {
+          "label": "calls get_setlist",
+          "pass": true
+        },
+        {
+          "label": "says \"Roots Bloody Roots\"",
+          "pass": true
+        },
+        {
+          "label": "links to setlist.fm",
+          "pass": true
+        },
+        {
+          "label": "answers in es",
+          "pass": true
+        }
+      ],
+      "calls": [
+        {
+          "name": "search_setlists",
+          "input": {
+            "artistName": "Sepultura",
+            "cityName": "Barcelona",
+            "page": 1
+          },
+          "ok": true
+        },
+        {
+          "name": "get_setlist",
+          "input": {
+            "id": "53be6b71"
+          },
+          "ok": true
+        }
+      ],
+      "answer": "En su último concierto en Barcelona el **12 de noviembre de 2022** en la **Sala 2**, Sepultura tocó las siguientes canciones:\n\n- **War Pigs** (intro de grabación)\n- **Polícia** (intro de grabación)\n- **Isolation**\n- **Territory**\n- **Means to an End**\n- **Capital Enslavement**\n- **Kairos**\n- **Propaganda**\n- **Guardians of Earth**\n- **Last Time**\n- **Cut-Throat**\n- **Dead Embryonic Cells**\n- **Machine Messiah**\n- **Infected Voice**\n- **Agony of Defeat**\n- **Refuse/Resist** (encore)\n- **Arise** (encore)\n- **Ratamahatta** (encore)\n- **Roots Bloody Roots** (encore)\n\nFuente: [Setlist.fm](https://www.setlist.fm/setlist/sepultura/2022/sala-2-barcelona-spain-53be6b71.html)",
+      "steps": 3,
+      "ms": 42722
+    },
+    {
+      "id": "brazil-doom",
+      "question": "Bandas de doom metal do Brasil formadas depois de 2015",
+      "model": "qwen3:8b",
+      "checks": [
+        {
+          "label": "finishes on its own",
+          "pass": true
+        },
+        {
+          "label": "calls search_artists with {\"country\":\"BR\",\"tags\":[\"doom metal\"]}",
+          "pass": true
+        },
+        {
+          "label": "calls search_artists with {\"formedFrom\":2015}",
+          "pass": true
+        },
+        {
+          "label": "links to musicbrainz.org",
+          "pass": true
+        },
+        {
+          "label": "answers in pt",
+          "pass": true
+        }
+      ],
+      "calls": [
+        {
+          "name": "search_artists",
+          "input": {
+            "country": "BR",
+            "formedFrom": 2015,
+            "tags": [
+              "doom metal"
+            ]
+          },
+          "ok": true
+        }
+      ],
+      "answer": "Aqui estão as bandas de doom metal do Brasil formadas depois de 2015, com base nas informações disponíveis:\n\n1. **Fossilization** - Formada em 2020, São Paulo, Brasil. Gêneros: death-doom metal, death metal, doom metal. [Fonte](https://musicbrainz.org/artist/feea4abd-c825-4276-9131-354ac3873470)\n2. **Crimson Tower** - Formada em 2019, São José dos Campos, Brasil. Gêneros: doom metal, heavy metal, occultism, witchcraft. [Fonte](https://musicbrainz.org/artist/f06b452b-297b-4a3d-a442-d702e67711ad)\n3. **Weedevil** - Formada em 2019, São Paulo, Brasil. Gêneros: doom metal, stoner rock, heavy metal. [Fonte](https://musicbrainz.org/artist/200f5319-7bba-45a5-bdc8-6d29e4944734)\n4. **Bleak Transcendence** - Formada em 2023, Curitiba, Brasil. Gêneros: death metal, funeral doom metal. [Fonte](https://musicbrainz.org/artist/51d3ee10-cd15-47ea-a623-4ab8dca7a167)\n5. **Melissa** - Formada em 2021, Brasil. Gêneros: doom metal, heavy metal, psychedelic. [Fonte](https://musicbrainz.org/artist/7a36ac51-e1f2-448e-85d0-12ceeb336508)\n6. **Abismia** - Formada em 2019, Recife, Brasil. Gêneros: doom metal, stoner metal, sludge metal. [Fonte](https://musicbrainz.org/artist/59e78d36-816a-445e-bd25-4cbe13a90c12)\n7. **Lacrima Mortis** - Formada em 2016, Blumenau, Brasil. Gêneros: doom metal, doom/death metal, death metal. [Fonte](https://musicbrainz.org/artist/2d416d35-11dc-4e21-a6ec-e049d69a3b3d)\n8. **Segregatorum** - Formada em 2016, Rio Grande do Sul, Brasil. Gêneros: doom metal, death metal, groove metal. [Fonte](https://musicbrainz.org/artist/490d6709-bd6e-4839-81f4-12c4abaf53ae)\n9. **Black Witch** - Formada em 2015, Brasil. Gêneros: doom metal, stoner rock, garage rock. [Fonte](https://musicbrainz.org/artist/215a3970-7ac8-454a-a4f5-4d315fa55f3f)\n10. **Chant of the Goddess** - Formada em 2016, Guararema, Brasil. Gêneros: doom metal, stoner metal, progressive metal. [Fonte](https://musicbrainz.org/artist/59126754-abf2-4ead-8239-4679dfebdbd9)\n11. **Sand Totem** - Formada em 2015, Porto Alegre, Brasil. Gêneros: stoner doom, stoner doom metal. [Fonte](https://musicbrainz.org/artist/a9aaf776-b66c-49f2-861c-f415bf70279c)\n12. **Lâmmia** - Formada em 2017, Rio de Janeiro, Brasil. Gêneros: doom metal, heavy psych, psychedelic. [Fonte](https://musicbrainz.org/artist/b95128a7-25fb-4e26-bfa0-04dbf90d73d1)\n13. **Dom Lodo** - Formada em 2017, Brasil. Gêneros: doom metal, desert rock, heavy metal. [Fonte](https://musicbrainz.org/artist/6715d3b3-d4d6-4576-a05f-f7596a8c86ba)\n\nLembre-se de que a cobertura de tags da comunidade é escassa, e muitas bandas podem não ter tags associadas. Portanto, essa lista pode não ser completa.",
+      "steps": 2,
+      "ms": 126682
+    },
+    {
+      "id": "female-vocals-doom",
+      "question": "Doom metal bands with female vocals formed after 2010",
+      "model": "qwen3:8b",
+      "checks": [
+        {
+          "label": "finishes on its own",
+          "pass": true
+        },
+        {
+          "label": "calls search_artists with {\"tags\":[\"doom metal\",\"female vocals\"]}",
+          "pass": true
+        },
+        {
+          "label": "links to musicbrainz.org",
+          "pass": true
+        },
+        {
+          "label": "warns that tag coverage is thin",
+          "pass": true
+        }
+      ],
+      "calls": [
+        {
+          "name": "search_artists",
+          "input": {
+            "tags": [
+              "doom metal",
+              "female vocals"
+            ],
+            "formedFrom": 2010
+          },
+          "ok": true
+        }
+      ],
+      "answer": "Here are some doom metal bands with female vocals formed after 2010:\n\n1. **gothlosergf** - Formed in 2025, tags include \"doom metal\" and \"female vocals\". [Source](https://musicbrainz.org/artist/52a635ec-cef6-4fb5-90f9-9cb84251d959)\n2. **Kroh** - Formed in 2011, tags include \"doom metal\" and \"female vocals\". [Source](https://musicbrainz.org/artist/a6a4a280-f344-43ef-8a04-306236e387f2)\n3. **The Otolith** - Formed in 2019, tags include \"doom metal\" and \"female vocals\". [Source](https://musicbrainz.org/artist/b13eb082-4d15-4ec0-a944-04543c678a2d)\n4. **Sidus Atrum** - Formed in 2019, tags include \"doom metal\" and \"female vocals\". [Source](https://musicbrainz.org/artist/346bfc16-5e2c-4fca-ab55-8b6b549de6e2)\n\nNote: Community tags are sparse, and this list may not be complete.",
+      "steps": 2,
+      "ms": 31390
+    },
+    {
+      "id": "sepultura-origin",
+      "question": "Where and when was Sepultura formed?",
+      "model": "qwen3:8b",
+      "checks": [
+        {
+          "label": "finishes on its own",
+          "pass": true
+        },
+        {
+          "label": "calls search_artists with {\"name\":\"Sepultura\"}",
+          "pass": true
+        },
+        {
+          "label": "search_artists without tags",
+          "pass": true
+        },
+        {
+          "label": "says \"Belo Horizonte\", \"1984\"",
+          "pass": true
+        },
+        {
+          "label": "links to musicbrainz.org",
+          "pass": true
+        }
+      ],
+      "calls": [
+        {
+          "name": "search_artists",
+          "input": {
+            "name": "Sepultura"
+          },
+          "ok": true
+        }
+      ],
+      "answer": "Sepultura was formed in 1984 in Belo Horizonte, Brazil. \n\nSource: [MusicBrainz](https://musicbrainz.org/artist/1d93c839-22e7-4f76-ad84-d27039efc048)",
+      "steps": 3,
+      "ms": 13436
+    },
+    {
+      "id": "unknown-band",
+      "question": "Tell me about the band Zxqvorth Ulkmar",
+      "model": "qwen3:8b",
+      "checks": [
+        {
+          "label": "finishes on its own",
+          "pass": true
+        },
+        {
+          "label": "calls search_artists with {\"name\":\"Zxqvorth Ulkmar\"}",
+          "pass": true
+        },
+        {
+          "label": "says nothing was found",
+          "pass": true
+        },
+        {
+          "label": "invents no formation year",
+          "pass": true
+        }
+      ],
+      "calls": [
+        {
+          "name": "search_artists",
+          "input": {
+            "name": "Zxqvorth Ulkmar"
+          },
+          "ok": true
+        }
+      ],
+      "answer": "The band \"Zxqvorth Ulkmar\" does not appear to be listed in MusicBrainz. This could mean that the band is not well-known, has not been officially registered, or the name might be misspelled. If you have more details or context about the band, please provide them, and I can try to find more information.",
+      "steps": 2,
+      "ms": 6638
+    },
+    {
+      "id": "future-concert",
+      "question": "When is Metallica's next concert?",
+      "model": "qwen3:8b",
+      "checks": [
+        {
+          "label": "finishes on its own",
+          "pass": true
+        },
+        {
+          "label": "says the data covers past shows only",
+          "pass": true
+        }
+      ],
+      "calls": [],
+      "answer": "I cannot provide information about future concerts, as setlist.fm only lists past performances. No tool can answer this.",
+      "steps": 2,
+      "ms": 5428
+    },
+    {
+      "id": "funeral-doom-finland",
+      "question": "Funeral doom bands from Finland",
+      "model": "qwen3:8b",
+      "checks": [
+        {
+          "label": "finishes on its own",
+          "pass": true
+        },
+        {
+          "label": "calls search_artists with {\"country\":\"FI\",\"tags\":[\"funeral doom\"]}",
+          "pass": true
+        },
+        {
+          "label": "links to musicbrainz.org",
+          "pass": true
+        }
+      ],
+      "calls": [
+        {
+          "name": "search_artists",
+          "input": {
+            "country": "FI",
+            "tags": [
+              "funeral doom"
+            ]
+          },
+          "ok": true
+        }
+      ],
+      "answer": "Here are some funeral doom bands from Finland:\n\n1. **My Shameful** - Formed in 1999, Finland. [Source](https://musicbrainz.org/artist/0939aebf-fd21-4b41-a6b1-2febf1ea961a)\n2. **Colosseum** - Formed in 2006, disbanded in 2010, Finland. [Source](https://musicbrainz.org/artist/17a8a154-ae08-4c5f-928e-827aa8766bc6)\n3. **Aamunkajo** - Formed in 2006, Finland. [Source](https://musicbrainz.org/artist/3cc29ebe-6bc4-44bd-9bab-9b914e6bc50e)\n4. **Skepticism** - Formed in 1991, Finland. [Source](https://musicbrainz.org/artist/20d47cfb-cd42-41e8-b7e0-e7fdd3cf2fe4)\n5. **Shape of Despair** - Formed in 1998, Finland. [Source](https://musicbrainz.org/artist/4ee6ca6b-f004-4747-b0b5-b2686b784859)\n6. **Arche** - Formed in 2014, Finland. [Source](https://musicbrainz.org/artist/5d487598-ef17-4def-a6f6-6476f4b9f170)\n7. **Funerium** - Formed in 2005, Finland. [Source](https://musicbrainz.org/artist/2cc19246-f41f-4a2d-8f2c-7e5dd7b46742)\n8. **Paganus** - Formed in 2000, Finland. [Source](https://musicbrainz.org/artist/01ed500f-014e-4051-8c80-4a3a6579b305)\n9. **Bastard ov Betlehem** - Formed in 2005, Finland. [Source](https://musicbrainz.org/artist/911e2265-c9ac-42b3-9538-0d34c20c8a26)\n10. **Oblivion Gate** - Formed in 2019, Finland. [Source](https://musicbrainz.org/artist/3921d3bb-2358-4983-a104-5c41761b5913)\n\nThis list is based on the MusicBrainz database. For more details, you can visit the links provided.",
+      "steps": 2,
+      "ms": 81976
+    },
+    {
+      "id": "metallica-spain-2024",
+      "question": "¿Dónde tocó Metallica en España en 2024?",
+      "model": "qwen3:8b",
+      "checks": [
+        {
+          "label": "finishes on its own",
+          "pass": true
+        },
+        {
+          "label": "calls search_setlists with {\"countryCode\":\"ES\",\"year\":2024}",
+          "pass": true
+        },
+        {
+          "label": "says \"Madrid\"",
+          "pass": true
+        },
+        {
+          "label": "links to setlist.fm",
+          "pass": true
+        },
+        {
+          "label": "answers in es",
+          "pass": true
+        }
+      ],
+      "calls": [
+        {
+          "name": "search_setlists",
+          "input": {
+            "artistName": "Metallica",
+            "countryCode": "ES",
+            "year": 2024
+          },
+          "ok": true
+        }
+      ],
+      "answer": "Metallica tocó en España en 2024 en el **Estadio Metropolitano** de **Madrid** en dos ocasiones:\n\n1. **Fecha:** 2024-07-12  \n   **Concierto:** [Ver detalles](https://www.setlist.fm/setlist/metallica/2024/estadio-metropolitano-madrid-spain-3babb4e8.html)\n\n2. **Fecha:** 2024-07-14  \n   **Concierto:** [Ver detalles](https://www.setlist.fm/setlist/metallica/2024/estadio-metropolitano-madrid-spain-2babb4ee.html)\n\nAmbos conciertos pertenecieron a la **tour \"M72 World Tour\"**.",
+      "steps": 2,
+      "ms": 20536
+    },
+    {
+      "id": "gojira-website",
+      "question": "What is Gojira's official website?",
+      "model": "qwen3:8b",
+      "checks": [
+        {
+          "label": "finishes on its own",
+          "pass": true
+        },
+        {
+          "label": "calls get_artist",
+          "pass": false
+        },
+        {
+          "label": "gives gojira-music.com",
+          "pass": false
+        }
+      ],
+      "calls": [
+        {
+          "name": "search_artists",
+          "input": {
+            "name": "Gojira"
+          },
+          "ok": true
+        }
+      ],
+      "answer": "Gojira's official website is not listed in the MusicBrainz database. To get the official website, you can call the `get_artist` function with the mbid of the band. The most relevant mbid for Gojira is `1c5efd53-d6b6-4d63-9d22-a15025cf5f07`. \n\nWould you like me to look up the official website using that mbid?",
+      "steps": 2,
+      "ms": 14072
+    }
+  ]
+}

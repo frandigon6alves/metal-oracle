@@ -1,0 +1,255 @@
+{
+ "https://api.setlist.fm/rest/1.0/search/setlists?artistName=Metallica&countryCode=ES&year=2024&p=1": {
+  "status": 200,
+  "body": {
+   "type": "setlists",
+   "itemsPerPage": 20,
+   "page": 1,
+   "total": 2,
+   "setlist": [
+    {
+     "id": "2babb4ee",
+     "versionId": "g5bad3b40",
+     "eventDate": "14-07-2024",
+     "lastUpdated": "2024-08-29T08:29:50.952+0000",
+     "artist": {
+      "mbid": "65f4f0c5-ef9e-490c-aee3-909e7ae6b2ab",
+      "name": "Metallica",
+      "sortName": "Metallica",
+      "disambiguation": "",
+      "url": "https://www.setlist.fm/setlists/metallica-3bd680c8.html"
+     },
+     "venue": {
+      "id": "73d04631",
+      "name": "Estadio Metropolitano",
+      "city": {
+       "id": "3117735",
+       "name": "Madrid",
+       "state": "Autonomous Region of Madrid",
+       "stateCode": "29",
+       "coords": {
+        "lat": 40.4165020941502,
+        "long": -3.70256423950195
+       },
+       "country": {
+        "code": "ES",
+        "name": "Spain"
+       }
+      },
+      "url": "https://www.setlist.fm/venue/estadio-metropolitano-madrid-spain-73d04631.html"
+     },
+     "tour": {
+      "name": "M72 World Tour"
+     },
+     "sets": {
+      "set": [
+       {
+        "song": [
+         {
+          "name": "It's a Long Way to the Top (If You Wanna Rock 'n' Roll)",
+          "tape": true,
+          "cover": {
+           "mbid": "66c662b6-6e2f-4930-8610-912e24c63ed1",
+           "name": "AC/DC",
+           "sortName": "AC/DC",
+           "disambiguation": "Australian hard rock band",
+           "url": "https://www.setlist.fm/setlists/acdc-23d6807b.html"
+          }
+         },
+         {
+          "name": "The Ecstasy of Gold",
+          "tape": true,
+          "cover": {
+           "mbid": "a16e47f5-aa54-47fe-87e4-bb8af91a9fdd",
+           "name": "Ennio Morricone",
+           "sortName": "Morricone, Ennio",
+           "disambiguation": "Italian classical and score composer",
+           "url": "https://www.setlist.fm/setlists/ennio-morricone-23d6a833.html"
+          }
+         },
+         {
+          "name": "Whiplash"
+         },
+         {
+          "name": "For Whom the Bell Tolls"
+         },
+         {
+          "name": "Ride the Lightning"
+         },
+         {
+          "name": "The Memory Remains"
+         },
+         {
+          "name": "Lux Æterna"
+         },
+         {
+          "name": "Too Far Gone?"
+         },
+         {
+          "name": "Kirk and Rob Doodle",
+          "info": "Miguel Ríos’ “Bienvenidos”"
+         },
+         {
+          "name": "Welcome Home (Sanitarium)"
+         },
+         {
+          "name": "Wherever I May Roam"
+         },
+         {
+          "name": "The Call of Ktulu"
+         },
+         {
+          "name": "The Unforgiven"
+         },
+         {
+          "name": "Inamorata"
+         },
+         {
+          "name": "Fight Fire With Fire"
+         },
+         {
+          "name": "Moth Into Flame"
+         },
+         {
+          "name": "One"
+         },
+         {
+          "name": "Enter Sandman"
+         },
+         {
+          "name": "The Ecstasy of Gold",
+          "tape": true,
+          "cover": {
+           "mbid": "a16e47f5-aa54-47fe-87e4-bb8af91a9fdd",
+           "name": "Ennio Morricone",
+           "sortName": "Morricone, Ennio",
+           "disambiguation": "Italian classical and score composer",
+           "url": "https://www.setlist.fm/setlists/ennio-morricone-23d6a833.html"
+          },
+          "info": "Metallica version"
+         }
+        ]
+       }
+      ]
+     },
+     "url": "https://www.setlist.fm/setlist/metallica/2024/estadio-metropolitano-madrid-spain-2babb4ee.html"
+    },
+    {
+     "id": "3babb4e8",
+     "versionId": "g73ad3ed9",
+     "eventDate": "12-07-2024",
+     "lastUpdated": "2024-08-29T06:18:49.992+0000",
+     "artist": {
+      "mbid": "65f4f0c5-ef9e-490c-aee3-909e7ae6b2ab",
+      "name": "Metallica",
+      "sortName": "Metallica",
+      "disambiguation": "",
+      "url": "https://www.setlist.fm/setlists/metallica-3bd680c8.html"
+     },
+     "venue": {
+      "id": "73d04631",
+      "name": "Estadio Metropolitano",
+      "city": {
+       "id": "3117735",
+       "name": "Madrid",
+       "state": "Autonomous Region of Madrid",
+       "stateCode": "29",
+       "coords": {
+        "lat": 40.4165020941502,
+        "long": -3.70256423950195
+       },
+       "country": {
+        "code": "ES",
+        "name": "Spain"
+       }
+      },
+      "url": "https://www.setlist.fm/venue/estadio-metropolitano-madrid-spain-73d04631.html"
+     },
+     "tour": {
+      "name": "M72 World Tour"
+     },
+     "sets": {
+      "set": [
+       {
+        "song": [
+         {
+          "name": "It's a Long Way to the Top (If You Wanna Rock 'n' Roll)",
+          "tape": true,
+          "cover": {
+           "mbid": "66c662b6-6e2f-4930-8610-912e24c63ed1",
+           "name": "AC/DC",
+           "sortName": "AC/DC",
+           "disambiguation": "Australian hard rock band",
+           "url": "https://www.setlist.fm/setlists/acdc-23d6807b.html"
+          }
+         },
+         {
+          "name": "The Ecstasy of Gold",
+          "tape": true,
+          "cover": {
+           "mbid": "a16e47f5-aa54-47fe-87e4-bb8af91a9fdd",
+           "name": "Ennio Morricone",
+           "sortName": "Morricone, Ennio",
+           "disambiguation": "Italian classical and score composer",
+           "url": "https://www.setlist.fm/setlists/ennio-morricone-23d6a833.html"
+          }
+         },
+         {
+          "name": "Creeping Death"
+         },
+         {
+          "name": "Harvester of Sorrow"
+         },
+         {
+          "name": "Cyanide"
+         },
+         {
+          "name": "King Nothing"
+         },
+         {
+          "name": "72 Seasons"
+         },
+         {
+          "name": "If Darkness Had a Son"
+         },
+         {
+          "name": "Kirk and Rob Doodle",
+          "info": "\"Sangria Brain\""
+         },
+         {
+          "name": "The Day That Never Comes"
+         },
+         {
+          "name": "Shadows Follow"
+         },
+         {
+          "name": "Orion"
+         },
+         {
+          "name": "Nothing Else Matters"
+         },
+         {
+          "name": "Sad but True"
+         },
+         {
+          "name": "Battery"
+         },
+         {
+          "name": "Fuel"
+         },
+         {
+          "name": "Seek & Destroy"
+         },
+         {
+          "name": "Master of Puppets"
+         }
+        ]
+       }
+      ]
+     },
+     "url": "https://www.setlist.fm/setlist/metallica/2024/estadio-metropolitano-madrid-spain-3babb4e8.html"
+    }
+   ]
+  }
+ }
+}

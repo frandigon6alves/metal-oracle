@@ -12,9 +12,9 @@ into Claude or any other MCP client.
 | Skill hiring managers ask for | Where it shows |
 |---|---|
 | Streaming LLM UI | Chat over SSE: token streaming, cancel, retry, error states |
-| Agents and tool calling | Claude calls typed tools; the UI shows each call, its input, timing and result |
+| Agents and tool calling | The model calls typed tools; the UI shows each call, its input, timing and result |
 | MCP | `packages/mcp` exposes the same tools over stdio |
-| Evals | Golden questions with expected tool calls and facts; CI fails on regressions |
+| Evals | Golden questions with expected tool calls and facts, graded by code; CI fails on regressions |
 | Production concerns | Rate limits per upstream, caching, retries, cost and latency per answer |
 | Frontend quality | Accessibility, Web Vitals budget in CI, Playwright tests with a mocked stream |
 
@@ -57,10 +57,10 @@ A clickable mockup is approved before milestone 3 starts.
 
 ```
 packages/core   typed clients (rate limit, cache, retries, schema validation) + tool definitions
-packages/agent  provider-agnostic agent loop (local model via Ollama, Claude), terminal script
+packages/agent  provider-agnostic agent loop (free local model via Ollama; Claude optional), terminal script
 apps/web        Next.js (App Router): chat UI, agent loop, SSE endpoint, EN/ES pages
 packages/mcp    MCP server (stdio) over the same tools
-evals/          golden questions, recorded fixtures, scorer
+evals/          golden questions, recorded API responses, scorer, report
 ```
 
 The tools live in `core` only once. The web agent and the MCP server import them; nothing about
@@ -71,11 +71,11 @@ MusicBrainz or setlist.fm is written twice.
 | # | Scope | Done when |
 |---|---|---|
 | 1 | `core`: MusicBrainz and setlist.fm clients, rate limiter, cache, schemas, tool definitions | Unit tests pass offline with recorded fixtures |
-| 2 | Agent loop over a provider interface: a local model (Ollama) for free development, Claude for evals and the demo; cost and latency per answer | A question returns a grounded answer in a terminal script |
+| 2 | Agent loop over a provider interface: a free local model (Ollama) by default, a Claude adapter that is optional and never required; cost and latency per answer | A question returns a grounded answer in a terminal script |
 | 3 | Web app: SSE endpoint, chat, tool-call timeline, cancel/retry, EN/ES pages, following the approved mockup | Playwright tests pass against a mocked stream; Lighthouse 95+ |
 | 4 | MCP server | Works in Claude Desktop with a documented config |
-| 5 | Evals: ~30 golden questions, tool-call and fact checks, CI job | Score in the README; CI fails if it drops |
-| 6 | Polish: README with demo GIF and architecture, Web Vitals budget, deploy | Public repo, live demo |
+| 5 | Evals: golden questions with tool-call and fact checks graded by code (no model as judge), run on the local model against recorded API responses | Report and score committed; CI checks the committed score and runs the tests, with no model in CI |
+| 6 | Polish: README with demo GIF and architecture, Web Vitals budget, a demo that replays recorded answers on free hosting | Public repo, live demo with no model on the server |
 
 ## Milestone 3 notes
 
@@ -94,10 +94,26 @@ MusicBrainz or setlist.fm is written twice.
 - A missing setlist.fm key no longer stops the server, web app or terminal script at startup: the
   concert tools answer with how to get a key.
 
+## Milestone 5 notes
+
+- `pnpm eval` runs the golden questions on qwen3:8b through Ollama and writes
+  [evals/REPORT.md](../evals/REPORT.md). Checks are code over the tool calls and the answer
+  (tool and arguments, text, links, language): no model grades another, so a run costs nothing.
+- MusicBrainz and setlist.fm answers are recorded as raw HTTP, keyed by URL (headers, and with them
+  the API key, are never stored). A fix in how `core` reads a response needs no new recording, and
+  `pnpm eval --mode replay` runs with no network.
+- CI has no model: `pnpm test` checks the committed report (score floor 80%, every question run
+  with the checks defined today) besides the unit and end-to-end tests.
+- The first full run (82%) showed the 8B model answering famous-band questions from memory, with
+  invented facts and invented MusicBrainz links. A prompt rule did not stop it, so the agent now
+  checks every answer in code: an answer with no tool result behind it, or a source link that no
+  tool returned, is discarded once and the model is told why. The web page clears the discarded
+  text; the terminal script prints a note.
+
 ## Eval seeds
 
-Failures seen while building the agent with a small local model (qwen3:8b). Each becomes a golden
-question in milestone 5, so a regression on any model fails CI.
+Failures seen with a small local model (qwen3:8b), first while building the agent and then in the
+first eval run. Each is a golden question, so a regression fails the evals.
 
 | Question | Failure | Fix |
 |---|---|---|
@@ -105,12 +121,18 @@ question in milestone 5, so a regression on any model fails CI.
 | Same | Added `year=2026`, which the user never asked for, and found nothing | Prompt limits the date to relative phrases; an empty result names its filters and suggests dropping one |
 | Same | Listed the recorded intro as a song played live | Prompt: songs with `tape: true` are listed apart |
 | Same | Looked the band up by tags instead of by name | Tool description: pass only `name` for a named band |
-| Doom bands with female vocals after 2010 | 4 results, no warning that tag coverage is thin | Open |
+| Doom bands with female vocals after 2010 | 4 results, no warning that tag coverage is thin | A search by tag with under 20 matches carries a note saying the list is likely incomplete |
+| Where and when was Sepultura formed? | Answered from memory ("Brasília") with an invented MusicBrainz link | Grounding check in the agent loop; the formation city (`formedIn`) is now in the tool result |
+| Where did Metallica play in Spain in 2024? | Invented a concert, with a made-up setlist.fm link | Grounding check |
+| What is Gojira's official website? | Called `get_artist` with a guessed id; later, gave the MusicBrainz page as the official site | The not-found error says ids come from `search_artists`; search results say links come from `get_artist` |
+| Same | Found the band and its id, then asked "Would you like me to look up the website?" instead of calling `get_artist` | Open: the prompt already says never to ask permission |
 
 ## Rules
 
 - Code, docs, commits and the repo are in English. Pages are in English and Spanish.
 - The model never invents facts: every band, date or concert in an answer comes from a tool
   result, and the answer links to the source page.
-- Secrets only from `.env` (`ANTHROPIC_API_KEY` of a personal account, `SETLISTFM_API_KEY`).
+- Free to run: a local model and free APIs. No step needs a paid API; Claude is an optional
+  provider.
+- Secrets only from `.env` (`SETLISTFM_API_KEY`; `ANTHROPIC_API_KEY` only to try Claude).
 - Tests never call the network: they use recorded fixtures.
