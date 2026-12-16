@@ -11,8 +11,8 @@ the agent made visible.
 |---|---|
 | 1. Core: MusicBrainz and setlist.fm clients, tools | Done |
 | 2. Agent loop (local model via Ollama, Claude) | Done |
-| 3. Web app (chat, tool-call timeline, EN/ES) | Next |
-| 4. MCP server | Planned |
+| 3. Web app (chat, tool-call timeline, EN/ES) | Done |
+| 4. MCP server | Next |
 | 5. Evals in CI | Planned |
 | 6. Polish and deploy | Planned |
 
@@ -34,6 +34,16 @@ pnpm --filter @metal-oracle/agent ask --provider anthropic "..."   # Claude: ANT
 ```
 
 Tool calls, steps, time, tokens and cost go to stderr; the answer goes to stdout.
+
+Or open the web app at http://localhost:3000 (English at `/en`, Spanish at `/es`):
+
+```sh
+pnpm dev
+pnpm e2e   # Playwright, desktop and phone, against a mocked answer stream
+```
+
+Band cards, concerts, the map and the setlist are built from the tool results, never from the
+model's text, so they can only show what MusicBrainz and setlist.fm returned.
 
 Node 24 and pnpm 11.
 

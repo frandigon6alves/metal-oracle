@@ -23,6 +23,8 @@ export interface HttpClientOptions {
   minIntervalMs: number;
   /** Retries for 429, 503 and network errors. */
   retries?: number;
+  /** First wait before a retry, doubled on each attempt. */
+  backoffMs?: number;
   timeoutMs?: number;
   cacheTtlMs?: number;
   cacheMaxEntries?: number;
@@ -44,6 +46,7 @@ export function createHttpClient(opts: HttpClientOptions) {
   const sleep = opts.sleep ?? ((ms: number) => new Promise<void>((r) => setTimeout(r, ms)));
   const now = opts.now ?? Date.now;
   const retries = opts.retries ?? 3;
+  const backoffMs = opts.backoffMs ?? 500;
   const timeoutMs = opts.timeoutMs ?? 10_000;
   const ttl = opts.cacheTtlMs ?? 10 * 60_000;
   const maxEntries = opts.cacheMaxEntries ?? 500;
@@ -104,13 +107,13 @@ export function createHttpClient(opts: HttpClientOptions) {
         r = await schedule(() => attempt(target));
       } catch (e) {
         lastError = e;
-        if (i < retries) await sleep(backoff(i));
+        if (i < retries) await sleep(backoffMs * 2 ** i);
         continue;
       }
       if (r.status === 404 && notFoundAsNull) return null;
       if (RETRYABLE.has(r.status)) {
         lastError = new UpstreamError(opts.source, r.status, describe(r.body));
-        if (i < retries) await sleep(r.retryAfterMs ?? backoff(i));
+        if (i < retries) await sleep(r.retryAfterMs ?? backoffMs * 2 ** i);
         continue;
       }
       if (r.status < 200 || r.status >= 300) throw new UpstreamError(opts.source, r.status, describe(r.body));
@@ -129,9 +132,6 @@ export function createHttpClient(opts: HttpClientOptions) {
   return { getJson, url };
 }
 
-function backoff(attempt: number): number {
-  return 500 * 2 ** attempt;
-}
 
 function describe(body: unknown): string {
   if (body && typeof body === 'object') {

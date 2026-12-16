@@ -77,6 +77,14 @@ MusicBrainz or setlist.fm is written twice.
 | 5 | Evals: ~30 golden questions, tool-call and fact checks, CI job | Score in the README; CI fails if it drops |
 | 6 | Polish: README with demo GIF and architecture, Web Vitals budget, deploy | Public repo, live demo |
 
+## Milestone 3 notes
+
+- Lighthouse on `/es` (production build, local): 100 / 100 / 100 / 100 on mobile and desktop.
+- No component library: the page needs a handful of buttons and lists, so Tailwind alone keeps the
+  bundle small. Radix comes in if a real dialog or menu appears.
+- The conversation lives in the browser (sessionStorage) and is sent back with each question; the
+  server validates its shape and size. Nothing is stored on the server.
+
 ## Eval seeds
 
 Failures seen while building the agent with a small local model (qwen3:8b). Each becomes a golden

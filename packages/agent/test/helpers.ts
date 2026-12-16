@@ -52,7 +52,7 @@ export function fakeTools() {
               formed: '2016',
               disbanded: null,
               disambiguation: null,
-              tags: [{ name: 'doom metal', count: 3 }],
+              tags: ['doom metal'],
               source: 'https://musicbrainz.org/artist/00000000-0000-4000-8000-000000000001',
             },
           ],

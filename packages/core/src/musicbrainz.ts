@@ -69,6 +69,9 @@ export function createMusicBrainz({
     baseUrl: 'https://musicbrainz.org/ws/2/',
     headers: { 'User-Agent': `metal-oracle/0.1.0 ( ${contact} )`, Accept: 'application/json' },
     minIntervalMs: 1100,
+    // "Server busy" (503) is common at peak hours and clears within seconds: wait up to ~15 s.
+    retries: 4,
+    backoffMs: 1000,
     ...(fetch ? { fetch } : {}),
     ...overrides,
   });
