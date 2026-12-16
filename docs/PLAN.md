@@ -31,6 +31,28 @@ in a live test, so the agent must say when a filter relies on tags and coverage 
 Not used: the Spotify Web API (recommendations, related artists and audio features are closed
 to new apps) and Encyclopaedia Metallum (no API; its terms forbid scraping).
 
+## Design
+
+The page must look modern and polished, not like a developer demo. Direction:
+
+- **Dark first**, near-black background with one hot accent (molten orange) and a light theme as
+  an option. Metal in attitude, not in clichés: no gothic body text, no skulls.
+- **Type:** a condensed display face for headings and band names, a clean sans for reading text,
+  a mono face for tool calls. Self-hosted, subset, `font-display: swap`.
+- **Answers as rich cards, not walls of text:** band cards (tags as chips, country, formation
+  year, links), concert cards and a map of the shows, setlists as a numbered list with encores
+  and covers marked.
+- **The agent at work is part of the show:** each tool call appears as a card that goes from
+  running (with elapsed time) to done, collapsible, with its input and a link to the source.
+- **Motion with purpose:** text streams in, cards enter softly; everything respects
+  `prefers-reduced-motion`.
+- **Components:** Tailwind CSS with accessible primitives (Radix / shadcn/ui), designed tokens
+  for colour, spacing and radius in one place.
+- **Quality bar:** Lighthouse 95+ in performance and accessibility, no layout shift while
+  streaming, keyboard and screen-reader friendly, responsive from 360 px.
+
+A clickable mockup is approved before milestone 3 starts.
+
 ## Architecture
 
 ```
@@ -49,7 +71,7 @@ MusicBrainz or setlist.fm is written twice.
 |---|---|---|
 | 1 | `core`: MusicBrainz and setlist.fm clients, rate limiter, cache, schemas, tool definitions | Unit tests pass offline with recorded fixtures |
 | 2 | Agent loop with Claude tool use, SSE endpoint, cost and latency per answer | A question returns a grounded answer in a terminal script |
-| 3 | Web app: chat, tool-call timeline, cancel/retry, EN/ES pages, accessible | Playwright tests pass against a mocked stream |
+| 3 | Web app: chat, tool-call timeline, cancel/retry, EN/ES pages, following the approved mockup | Playwright tests pass against a mocked stream; Lighthouse 95+ |
 | 4 | MCP server | Works in Claude Desktop with a documented config |
 | 5 | Evals: ~30 golden questions, tool-call and fact checks, CI job | Score in the README; CI fails if it drops |
 | 6 | Polish: README with demo GIF and architecture, Web Vitals budget, deploy | Public repo, live demo |
