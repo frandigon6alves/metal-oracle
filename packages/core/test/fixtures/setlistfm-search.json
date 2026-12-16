@@ -1,0 +1,62 @@
+{
+  "type": "setlists",
+  "itemsPerPage": 20,
+  "page": 1,
+  "total": 3,
+  "setlist": [
+    {
+      "id": "3bd6a4f0",
+      "versionId": "g6bd7a6c4",
+      "eventDate": "14-06-2026",
+      "lastUpdated": "2026-06-15T09:12:41.000+0000",
+      "artist": { "mbid": "00000000-0000-4000-8000-000000000001", "name": "Example Doom Band", "sortName": "Example Doom Band", "disambiguation": "", "url": "https://www.setlist.fm/setlists/example-doom-band-1.html" },
+      "venue": {
+        "id": "6bd6ca6e",
+        "name": "Sala Apolo",
+        "city": { "id": "3128760", "name": "Barcelona", "state": "Catalonia", "stateCode": "56", "coords": { "lat": 41.3888, "long": 2.159 }, "country": { "code": "ES", "name": "Spain" } },
+        "url": "https://www.setlist.fm/venue/sala-apolo-barcelona-spain-6bd6ca6e.html"
+      },
+      "tour": { "name": "European Tour 2026" },
+      "sets": {
+        "set": [
+          { "song": [ { "name": "Intro", "tape": true }, { "name": "First Song" }, { "name": "Second Song", "info": "Live debut" }, { "name": "Planet Caravan", "cover": { "mbid": "5182c1d9-c7d2-4dad-afa0-ccfeada921a8", "name": "Black Sabbath", "sortName": "Black Sabbath", "url": "https://www.setlist.fm/setlists/black-sabbath-bd6bd12.html" } } ] },
+          { "encore": 1, "song": [ { "name": "Last Song" } ] }
+        ]
+      },
+      "info": "",
+      "url": "https://www.setlist.fm/setlist/example-doom-band/2026/sala-apolo-barcelona-spain-3bd6a4f0.html"
+    },
+    {
+      "id": "1bd6a4f4",
+      "versionId": "g5bd7a6c8",
+      "eventDate": "02-05-2026",
+      "lastUpdated": "2026-05-03T10:00:00.000+0000",
+      "artist": { "mbid": "00000000-0000-4000-8000-000000000001", "name": "Example Doom Band", "sortName": "Example Doom Band", "disambiguation": "", "url": "https://www.setlist.fm/setlists/example-doom-band-1.html" },
+      "venue": {
+        "id": "4bd6cb2a",
+        "name": "Fabrique",
+        "city": { "id": "3448439", "name": "São Paulo", "state": "São Paulo", "stateCode": "27", "coords": { "lat": -23.5475, "long": -46.6361 }, "country": { "code": "BR", "name": "Brazil" } },
+        "url": "https://www.setlist.fm/venue/fabrique-sao-paulo-brazil-4bd6cb2a.html"
+      },
+      "sets": { "set": [] },
+      "info": "",
+      "url": "https://www.setlist.fm/setlist/example-doom-band/2026/fabrique-sao-paulo-brazil-1bd6a4f4.html"
+    },
+    {
+      "id": "73bd6a4c",
+      "versionId": "g3bd7a6d0",
+      "eventDate": "21-03-2026",
+      "lastUpdated": "2026-03-22T10:00:00.000+0000",
+      "artist": { "mbid": "00000000-0000-4000-8000-000000000001", "name": "Example Doom Band", "sortName": "Example Doom Band", "disambiguation": "", "url": "https://www.setlist.fm/setlists/example-doom-band-1.html" },
+      "venue": {
+        "id": "23d6b8a7",
+        "name": "Turock",
+        "city": { "id": "2928810", "name": "Essen", "state": "North Rhine-Westphalia", "stateCode": "07", "coords": { "lat": 51.4566, "long": 7.0123 }, "country": { "code": "DE", "name": "Germany" } },
+        "url": "https://www.setlist.fm/venue/turock-essen-germany-23d6b8a7.html"
+      },
+      "sets": { "set": [ { "song": [ { "name": "First Song" } ] } ] },
+      "info": "",
+      "url": "https://www.setlist.fm/setlist/example-doom-band/2026/turock-essen-germany-73bd6a4c.html"
+    }
+  ]
+}
