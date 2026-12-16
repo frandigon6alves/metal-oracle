@@ -57,6 +57,7 @@ A clickable mockup is approved before milestone 3 starts.
 
 ```
 packages/core   typed clients (rate limit, cache, retries, schema validation) + tool definitions
+packages/agent  provider-agnostic agent loop (local model via Ollama, Claude), terminal script
 apps/web        Next.js (App Router): chat UI, agent loop, SSE endpoint, EN/ES pages
 packages/mcp    MCP server (stdio) over the same tools
 evals/          golden questions, recorded fixtures, scorer
@@ -70,11 +71,24 @@ MusicBrainz or setlist.fm is written twice.
 | # | Scope | Done when |
 |---|---|---|
 | 1 | `core`: MusicBrainz and setlist.fm clients, rate limiter, cache, schemas, tool definitions | Unit tests pass offline with recorded fixtures |
-| 2 | Agent loop with Claude tool use, SSE endpoint, cost and latency per answer | A question returns a grounded answer in a terminal script |
-| 3 | Web app: chat, tool-call timeline, cancel/retry, EN/ES pages, following the approved mockup | Playwright tests pass against a mocked stream; Lighthouse 95+ |
+| 2 | Agent loop over a provider interface: a local model (Ollama) for free development, Claude for evals and the demo; cost and latency per answer | A question returns a grounded answer in a terminal script |
+| 3 | Web app: SSE endpoint, chat, tool-call timeline, cancel/retry, EN/ES pages, following the approved mockup | Playwright tests pass against a mocked stream; Lighthouse 95+ |
 | 4 | MCP server | Works in Claude Desktop with a documented config |
 | 5 | Evals: ~30 golden questions, tool-call and fact checks, CI job | Score in the README; CI fails if it drops |
 | 6 | Polish: README with demo GIF and architecture, Web Vitals budget, deploy | Public repo, live demo |
+
+## Eval seeds
+
+Failures seen while building the agent with a small local model (qwen3:8b). Each becomes a golden
+question in milestone 5, so a regression on any model fails CI.
+
+| Question | Failure | Fix |
+|---|---|---|
+| Songs of Sepultura's last show in Barcelona | Invented a song list: the concert search returns no songs | Concert lists say songs are not included and name `get_setlist`; prompt says finish the job |
+| Same | Added `year=2026`, which the user never asked for, and found nothing | Prompt limits the date to relative phrases; an empty result names its filters and suggests dropping one |
+| Same | Listed the recorded intro as a song played live | Prompt: songs with `tape: true` are listed apart |
+| Same | Looked the band up by tags instead of by name | Tool description: pass only `name` for a named band |
+| Doom bands with female vocals after 2010 | 4 results, no warning that tag coverage is thin | Open |
 
 ## Rules
 

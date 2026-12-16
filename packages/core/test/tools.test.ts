@@ -65,6 +65,20 @@ describe('runTool', () => {
     expect(concerts).toHaveLength(3);
     expect(concerts[0]).toMatchObject({ city: 'Barcelona', songCount: 4 });
     expect(concerts[0]).not.toHaveProperty('songs');
+    expect((r.result as { note: string }).note).toMatch(/Call get_setlist/);
+  });
+
+  it('search_setlists with no match names the filters so the model can drop one', async () => {
+    const { ctx: c } = ctx([], [{ status: 404, body: { code: 404, message: 'not found' } }]);
+    const r = await runTool('search_setlists', { artistName: 'Sepultura', cityName: 'Barcelona', year: 2026 }, c);
+    expect(r).toEqual({
+      ok: true,
+      result: {
+        total: 0,
+        concerts: [],
+        note: 'No concerts match all of: artistName=Sepultura, cityName=Barcelona, year=2026. If the user did not ask for one of these filters, search again without it.',
+      },
+    });
   });
 
   it('search_setlists with a region scans up to 3 pages and keeps only that region', async () => {

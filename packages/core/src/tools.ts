@@ -22,12 +22,24 @@ function tool<S extends z.ZodType>(t: Tool<S>): Tool<S> {
 const REGIONS = ['Europe', 'South America', 'North America', 'Other'] as const satisfies readonly Region[];
 /** Pages fetched at most when a region filter is applied on our side. */
 const MAX_PAGES_FOR_REGION = 3;
+/** An empty result names its filters, so the model can drop one the user never asked for and retry. */
+function noMatch(search: Record<string, unknown>): string {
+  const filters = Object.entries(search)
+    .filter(([k, v]) => k !== 'page' && v !== undefined)
+    .map(([k, v]) => `${k}=${String(v)}`)
+    .join(', ');
+  return `No concerts match all of: ${filters}. If the user did not ask for one of these filters, search again without it.`;
+}
+
+/** Put in every concert list: small models otherwise invent the songs instead of fetching them. */
+const SONGS_NOT_INCLUDED = 'Song names are not in this list. Call get_setlist with a concert id to get them.';
 
 export const searchArtists = tool({
   name: 'search_artists',
   description:
     'Find bands and artists in MusicBrainz by genre or community tag (e.g. "doom metal", "female vocals"), ' +
-    'country of origin and formation year. Every tag must match. Returns at most `limit` artists, most relevant first.',
+    'country of origin and formation year. Every tag must match. Returns at most `limit` artists, most relevant first. ' +
+    'To look up a band the user names, pass only `name`.',
   input: z.object({
     tags: z.array(z.string().min(2)).max(4).optional().describe('Genres or tags, lower case, e.g. ["doom metal", "female vocals"]'),
     country: z.string().length(2).optional().describe('Country of origin, ISO 3166-1 alpha-2, e.g. "BR"'),
@@ -65,7 +77,8 @@ export const getArtist = tool({
 export const searchSetlists = tool({
   name: 'search_setlists',
   description:
-    'Find concerts in setlist.fm by artist (prefer the MusicBrainz id), country, city, venue, tour, year or date. ' +
+    'Find past concerts in setlist.fm by artist (MusicBrainz id or name), country, city, venue, tour, year or date. ' +
+    'Results come newest first, so for the latest show leave out year and date. ' +
     'Optional `region` keeps only shows in that region. Returns concerts without songs; use get_setlist for the songs.',
   input: z.object({
     artistMbid: z.uuid().optional(),
@@ -82,7 +95,8 @@ export const searchSetlists = tool({
   async run({ region, ...search }, { setlistfm }) {
     if (!region) {
       const res = await setlistfm.searchSetlists(search);
-      return { total: res.total, page: res.page, pages: res.pages, concerts: res.setlists.map(summary) };
+      if (res.total === 0) return { total: 0, concerts: [], note: noMatch(search) };
+      return { total: res.total, page: res.page, pages: res.pages, note: SONGS_NOT_INCLUDED, concerts: res.setlists.map(summary) };
     }
     const concerts: Setlist[] = [];
     let last = search.page;
@@ -100,6 +114,7 @@ export const searchSetlists = tool({
       totalBeforeRegionFilter: total,
       region,
       scannedPages: `${search.page}-${last} of ${pages}`,
+      note: SONGS_NOT_INCLUDED,
       concerts: concerts.map(summary),
     };
   },
