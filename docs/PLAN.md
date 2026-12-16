@@ -75,7 +75,8 @@ MusicBrainz or setlist.fm is written twice.
 | 3 | Web app: SSE endpoint, chat, tool-call timeline, cancel/retry, EN/ES pages, following the approved mockup | Playwright tests pass against a mocked stream; Lighthouse 95+ |
 | 4 | MCP server | Works in Claude Desktop with a documented config |
 | 5 | Evals: golden questions with tool-call and fact checks graded by code (no model as judge), run on the local model against recorded API responses | Report and score committed; CI checks the committed score and runs the tests, with no model in CI |
-| 6 | Polish: README with demo GIF and architecture, Web Vitals budget, a demo that replays recorded answers on free hosting | Public repo, live demo with no model on the server |
+| 6 | Polish: README with demo GIF and architecture, Web Vitals budget in CI | README shows the project without running it; CI fails on a performance regression |
+| 7 | Public demo that replays recorded answers on free hosting (on hold) | Public repo, live demo with no model on the server |
 
 ## Milestone 3 notes
 
@@ -109,6 +110,17 @@ MusicBrainz or setlist.fm is written twice.
   checks every answer in code: an answer with no tool result behind it, or a source link that no
   tool returned, is discarded once and the model is told why. The web page clears the discarded
   text; the terminal script prints a note.
+
+## Milestone 6 notes
+
+- The GIF and screenshots are real answers from qwen3:8b on a laptop, captured with Playwright and
+  encoded without ffmpeg; the GIF is sped up and says so.
+- Fixed while capturing: the answer column narrowed when the map arrived at the end of an answer,
+  and answers without concerts ran the full page width. Once a question is asked the side column
+  is kept, so the text never reflows.
+- Lighthouse CI on the production build of `/en` and `/es` (three runs each, median): local runs
+  score 100 in every category with LCP about 0.76 s, TBT under 10 ms and CLS 0. Only the start page
+  is measured: an answer needs a model.
 
 ## Eval seeds
 

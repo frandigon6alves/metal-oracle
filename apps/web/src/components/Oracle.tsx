@@ -148,9 +148,13 @@ export function Oracle({ lang }: { lang: Lang }) {
         </div>
       </header>
 
-      {/* Phones read question, answer, map and setlist, then the box for the next question. */}
+      {/*
+        Phones read question, answer, map and setlist, then the box for the next question.
+        Once a question is asked the side column is kept even while empty, so the answer never
+        reflows when the map arrives, and text without a map keeps a readable line length.
+      */}
       <main
-        className={`mx-auto grid max-w-[1360px] items-start gap-x-8 gap-y-6 px-4 py-8 sm:px-8 ${aside ? 'lg:grid-cols-[minmax(0,1fr)_380px]' : ''}`}
+        className={`mx-auto grid max-w-[1360px] items-start gap-x-8 gap-y-6 px-4 py-8 sm:px-8 ${state.turns.length > 0 ? 'lg:grid-cols-[minmax(0,1fr)_380px]' : ''}`}
       >
         <section className="flex min-w-0 flex-col gap-6">
           {state.turns.length === 0 && (
